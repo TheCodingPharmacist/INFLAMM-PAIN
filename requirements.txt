@@ -1,0 +1,7 @@
+GEOparse
+pandas
+numpy
+matplotlib
+scikit-learn
+jupyterlab
+ipykernel

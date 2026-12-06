@@ -1,0 +1,16 @@
+Sample_ID,Title,Source,Characteristics,Group
+GSM8659433,Naïve-rep 1,Dorsal root ganglion,"['tissue: Dorsal root ganglion', 'genotype: WT', 'treatment: No treatment']",Naïve
+GSM8659434,Naïve-rep 2,Dorsal root ganglion,"['tissue: Dorsal root ganglion', 'genotype: WT', 'treatment: No treatment']",Naïve
+GSM8659435,Naïve-rep 3,Dorsal root ganglion,"['tissue: Dorsal root ganglion', 'genotype: WT', 'treatment: No treatment']",Naïve
+GSM8659436,CFA-rep 1,Dorsal root ganglion,"['tissue: Dorsal root ganglion', 'genotype: WT', ""treatment: Complete Freund's adjuvant (CFA)""]",CFA
+GSM8659437,CFA-rep 2,Dorsal root ganglion,"['tissue: Dorsal root ganglion', 'genotype: WT', ""treatment: Complete Freund's adjuvant (CFA)""]",CFA
+GSM8659438,CFA-rep 3,Dorsal root ganglion,"['tissue: Dorsal root ganglion', 'genotype: WT', ""treatment: Complete Freund's adjuvant (CFA)""]",CFA
+GSM8659439,LLC-rep 1,Dorsal root ganglion,"['tissue: Dorsal root ganglion', 'genotype: WT', 'treatment: Lewis lung carcinoma (LLC)']",LLC
+GSM8659440,LLC-rep 2,Dorsal root ganglion,"['tissue: Dorsal root ganglion', 'genotype: WT', 'treatment: Lewis lung carcinoma (LLC)']",LLC
+GSM8659441,LLC-rep 3,Dorsal root ganglion,"['tissue: Dorsal root ganglion', 'genotype: WT', 'treatment: Lewis lung carcinoma (LLC)']",LLC
+GSM8659442,PTX-rep 1,Dorsal root ganglion,"['tissue: Dorsal root ganglion', 'genotype: WT', 'treatment: Paclitaxel (PTX)']",PTX
+GSM8659443,PTX-rep 2,Dorsal root ganglion,"['tissue: Dorsal root ganglion', 'genotype: WT', 'treatment: Paclitaxel (PTX)']",PTX
+GSM8659444,PTX-rep 3,Dorsal root ganglion,"['tissue: Dorsal root ganglion', 'genotype: WT', 'treatment: Paclitaxel (PTX)']",PTX
+GSM8659445,SNL-rep 1,Dorsal root ganglion,"['tissue: Dorsal root ganglion', 'genotype: WT', 'treatment: Spinal nerve ligation (SNL)']",SNL
+GSM8659446,SNL-rep 2,Dorsal root ganglion,"['tissue: Dorsal root ganglion', 'genotype: WT', 'treatment: Spinal nerve ligation (SNL)']",SNL
+GSM8659447,SNL-rep 3,Dorsal root ganglion,"['tissue: Dorsal root ganglion', 'genotype: WT', 'treatment: Spinal nerve ligation (SNL)']",SNL
