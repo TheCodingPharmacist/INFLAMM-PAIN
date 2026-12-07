@@ -39,3 +39,11 @@ Python, Pandas, NumPy, Matplotlib and Jupyter Notebook.
 ### Project Status
 Week 1: Dataset exploration and expression comparison.
 Further functional enrichment and network analyses are planned.
+
+### Accessing the results
+
+The `results/tables/` directory contains the complete CSV output tables generated during the Week 1 analysis.
+
+For convenient viewing directly on GitHub, lightweight previews containing the first 100 data rows are available in `results/tables/previews/`.
+
+The preview files are intended for quick inspection. The original CSV files contain the complete results and should be downloaded for full analysis.
