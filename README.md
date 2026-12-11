@@ -53,30 +53,54 @@ Python, Pandas, NumPy, Matplotlib, Jupyter Notebook, Ensembl BioMart, g:Profiler
 ```text
 INFLAMM-PAIN/
 ├── README.md
+├── requirements.txt
 ├── weekly_reports/
 │   ├── WEEK1.md
 │   ├── WEEK2.md
 │   ├── WEEK3.md
 │   └── WEEK4.md
 ├── notebooks/
+│   ├── 00_master_analysis.ipynb
 │   ├── 01_data_exploration.ipynb
 │   ├── 02_functional_annotation.ipynb
 │   ├── 03_protein_characterisation.ipynb
 │   └── 04_PPI_and_STRING_analysis.ipynb
 ├── data/
-│   ├── raw/
 │   └── processed/
-└── results/
-    ├── figures/
-    │   ├── week1/
-    │   ├── week2/
-    │   ├── week3/
-    │   └── week4/
-    └── tables/
-        ├── week1/
-        ├── week2/
-        ├── week3/
-        └── week4/
+│       ├── expression and sample metadata tables
+│       ├── protein_sequences/
+│       │   └── shortlisted_mouse_proteins.fasta
+│       └── structures/
+│           ├── alphafold/    # Predicted protein structures (.cif)
+│           └── pae/          # Predicted aligned error data (.json)
+├── results/
+│   ├── figures/
+│   │   ├── alphafold_confidence/
+│   │   └── expression, PCA, and PPI visualisations
+│   └── tables/
+│       ├── previews/
+│       ├── expression analysis outputs
+│       ├── protein mapping and structural assessments
+│       └── STRING interaction and network analysis outputs
+├── references/
+│   ├── Methodology/
+│   │   ├── candidate_prioritisation.md
+│   │   ├── final_candidate_justification.md
+│   │   ├── final_research_audit.md
+│   │   ├── literature_search_log.md
+│   │   └── mechanistic_literature_synthesis.md
+│   ├── databases/
+│   │   ├── INFLAMM-PAIN_literature_database.csv
+│   │   └── candidate_evidence_matrix.csv
+│   ├── Papers/              # Literature PDFs, when added
+│   ├── candidate_literature_review.md
+│   ├── essential_reading_guide.md
+│   ├── researcher_defence_guide.md
+│   ├── references.bib
+│   └── README.md
+├── dashboard/
+├── src/
+└── tests/
 ```
 
 ### Limitations
