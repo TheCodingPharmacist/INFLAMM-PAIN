@@ -21,3 +21,5 @@ venv/
 # Duplicate outputs created during notebook exploration
 notebooks/data/
 notebooks/results/
+
+/results.zip

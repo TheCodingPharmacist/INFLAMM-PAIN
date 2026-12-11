@@ -1,0 +1,26 @@
+gene,uniprot_accession,protein_name,sequence_length,uniprot_reported_length,length_matches
+Scn10a,Q6QIY3,Sodium channel protein type 10 subunit alpha (Peripheral nerve sodium channel 3) (PN3) (Sensory neuron sodium channel) (Sodium channel protein type X subunit alpha) (Voltage-gated sodium channel subunit alpha Nav1.8),1958,1958,True
+Fgf13,P70377,Fibroblast growth factor 13 (FGF-13) (Fibroblast growth factor homologous factor 2) (FHF-2),245,245,True
+Ngfr,Q9Z0W1,Tumor necrosis factor receptor superfamily member 16 (Low affinity neurotrophin receptor p75NTR) (Low-affinity nerve growth factor receptor) (NGF receptor) (Low-affinity nerve growth factor receptor p75NGFR) (Low-affinity nerve growth factor receptor p75NGR) (CD antigen CD271),427,427,True
+Grin1,P35438,"Glutamate receptor ionotropic, NMDA 1 (GluN1) (Glutamate [NMDA] receptor subunit zeta-1) (N-methyl-D-aspartate receptor subunit NR1) (NMD-R1)",938,938,True
+Ntrk2,P15209,BDNF/NT-3 growth factors receptor (EC 2.7.10.1) (GP145-TrkB/GP95-TrkB) (Trk-B) (Neurotrophic tyrosine kinase receptor type 2) (TrkB tyrosine kinase),821,821,True
+Edn1,P22387,Endothelin-1 (ET-1) (Preproendothelin-1) (PPET1) [Cleaved into: Big endothelin-1],202,202,True
+Tgfb1,P04202,Transforming growth factor beta-1 proprotein [Cleaved into: Latency-associated peptide (LAP); Transforming growth factor beta-1 (TGF-beta-1)],390,390,True
+Mapk3,Q63844,Mitogen-activated protein kinase 3 (MAP kinase 3) (MAPK 3) (EC 2.7.11.24) (ERT2) (Extracellular signal-regulated kinase 1) (ERK-1) (Insulin-stimulated MAP2 kinase) (MAP kinase isoform p44) (p44-MAPK) (MNK1) (Microtubule-associated protein 2 kinase) (p44-ERK1),380,380,True
+Map2k1,P31938,Dual specificity mitogen-activated protein kinase kinase 1 (MAP kinase kinase 1) (MAPKK 1) (EC 2.7.12.2) (ERK activator kinase 1) (MAPK/ERK kinase 1) (MEK 1),393,393,True
+Prkaca,P05132,cAMP-dependent protein kinase catalytic subunit alpha (PKA C-alpha) (EC 2.7.11.11),351,351,True
+Ppp3ca,P63328,Protein phosphatase 3 catalytic subunit alpha (EC 3.1.3.16) (CAM-PRP catalytic subunit) (Calcineurin A alpha) (Calmodulin-dependent calcineurin A subunit alpha isoform) (CNA alpha) (Serine/threonine-protein phosphatase 2B catalytic subunit alpha isoform),521,521,True
+Rac1,P63001,Ras-related C3 botulinum toxin substrate 1 (EC 3.6.5.2) (p21-Rac1),192,192,True
+Src,P05480,Proto-oncogene tyrosine-protein kinase Src (EC 2.7.10.2) (Proto-oncogene c-Src) (pp60c-src) (p60-Src),535,535,True
+Akt1,P31750,RAC-alpha serine/threonine-protein kinase (EC 2.7.11.1) (AKT1 kinase) (Protein kinase B) (PKB) (Protein kinase B alpha) (PKB alpha) (Proto-oncogene c-Akt) (RAC-PK-alpha) (Thymoma viral proto-oncogene),480,480,True
+Mtor,Q9JLN9,Serine/threonine-protein kinase mTOR (EC 2.7.11.1) (FK506-binding protein 12-rapamycin complex-associated protein 1) (FKBP12-rapamycin complex-associated protein) (Mammalian target of rapamycin) (mTOR) (Mechanistic target of rapamycin) (Rapamycin target protein 1) (RAPT1) (Tyrosine-protein kinase mTOR) (EC 2.7.10.2),2549,2549,True
+Pten,O08586,"Phosphatidylinositol 3,4,5-trisphosphate 3-phosphatase and dual-specificity protein phosphatase PTEN (EC 3.1.3.16) (EC 3.1.3.48) (EC 3.1.3.67) (Inositol polyphosphate 3-phosphatase) (EC 3.1.3.-) (Mutated in multiple advanced cancers 1) (Phosphatase and tensin homolog)",403,403,True
+Braf,P28028,Serine/threonine-protein kinase B-raf (EC 2.7.11.1) (Proto-oncogene B-Raf),751,751,True
+Fgfr1,P16092,Fibroblast growth factor receptor 1 (FGFR-1) (bFGF-R-1) (EC 2.7.10.1) (Basic fibroblast growth factor receptor 1) (MFR) (Proto-oncogene c-Fgr) (CD antigen CD331),822,822,True
+Ephb2,P54763,Ephrin type-B receptor 2 (EC 2.7.10.1) (Neural kinase) (Nuk receptor tyrosine kinase) (Tyrosine-protein kinase receptor EPH-3) (Tyrosine-protein kinase receptor SEK-3) [Cleaved into: EphB2/CTF1; EphB2/CTF2],986,986,True
+Epha4,Q03137,Ephrin type-A receptor 4 (EC 2.7.10.1) (Tyrosine-protein kinase receptor MPK-3) (Tyrosine-protein kinase receptor SEK-1),986,986,True
+Slc8a3,S4R2P9,Sodium/calcium exchanger 3 (Na(+)/Ca(2+)-exchange protein 3) (Solute carrier family 8 member 3),928,928,True
+Kcnj11,Q61743,"ATP-sensitive inward rectifier potassium channel 11 (Inward rectifier K(+) channel Kir6.2) (Potassium channel, inwardly rectifying subfamily J member 11)",390,390,True
+Cplx1,P63040,Complexin-1 (921-S) (Complexin I) (CPX I) (Synaphin-2),134,134,True
+Snapin,Q9Z266,SNARE-associated protein Snapin (Biogenesis of lysosome-related organelles complex 1 subunit 7) (BLOC-1 subunit 7) (Synaptosomal-associated protein 25-binding protein) (SNAP-associated protein),136,136,True
+Kif5a,P33175,Kinesin heavy chain isoform 5A (EC 5.6.1.3) (Kinesin heavy chain neuron-specific 1) (Neuronal kinesin heavy chain) (NKHC),1027,1027,True
