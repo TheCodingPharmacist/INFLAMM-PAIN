@@ -92,7 +92,6 @@ INFLAMM-PAIN/
 │   ├── databases/
 │   │   ├── INFLAMM-PAIN_literature_database.csv
 │   │   └── candidate_evidence_matrix.csv
-│   ├── Papers/              # Literature PDFs, when added
 │   ├── candidate_literature_review.md
 │   ├── essential_reading_guide.md
 │   ├── researcher_defence_guide.md
