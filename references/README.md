@@ -37,14 +37,14 @@ The reference library contains scientific publications, database resources and m
 
 ## Targeted candidate literature review
 
-- [`final_research_audit.md`](final_research_audit.md) documents the original shortlist provenance, selection gaps and final scientific/citation audit.
-- [`candidate_evidence_matrix.csv`](candidate_evidence_matrix.csv) provides one row per shortlisted mouse gene, descriptive project expression, selection rationale and literature evidence tier.
+- [`final_research_audit.md`](Methodology/final_research_audit.md) documents the original shortlist provenance, selection gaps and final scientific/citation audit.
+- [`candidate_evidence_matrix.csv`](databases/candidate_evidence_matrix.csv) provides one row per shortlisted mouse gene, descriptive project expression, selection rationale and literature evidence tier.
 - [`essential_reading_guide.md`](essential_reading_guide.md) identifies 12 essential full-text papers plus three supporting papers with direct article/PDF links and section-level reading pointers.
-- [`candidate_prioritisation.md`](candidate_prioritisation.md) assesses published evidence independently from expression magnitude.
-- [`mechanistic_literature_synthesis.md`](mechanistic_literature_synthesis.md) summarizes shared mechanisms without inferring pathway activation from enrichment.
+- [`candidate_prioritisation.md`](Methodology/candidate_prioritisation.md) assesses published evidence independently from expression magnitude.
+- [`mechanistic_literature_synthesis.md`](Methodology/mechanistic_literature_synthesis.md) summarizes shared mechanisms without inferring pathway activation from enrichment.
 - [`candidate_literature_review.md`](candidate_literature_review.md) synthesizes project observations, published evidence and hypotheses.
-- [`final_candidate_justification.md`](final_candidate_justification.md) provides the integrated report-ready literature chapter and candidate evidence assessment.
+- [`final_candidate_justification.md`](Methodology/final_candidate_justification.md) provides the integrated report-ready literature chapter and candidate evidence assessment.
 - [`researcher_defence_guide.md`](researcher_defence_guide.md) provides concise candidate summaries, terminology and examiner-question preparation.
-- [`literature_search_log.md`](literature_search_log.md) records search date, query families, screening and access counts.
+- [`literature_search_log.md`](Methodology/literature_search_log.md) records search date, query families, screening and access counts.
 
 The candidate review retains the original shortlist and reports it as exploratory. No literature claim upgrades the project's FPKM comparison to validated differential expression.
