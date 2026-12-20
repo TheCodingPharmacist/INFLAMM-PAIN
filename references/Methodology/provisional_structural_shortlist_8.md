@@ -1,6 +1,6 @@
 # Provisional eight-candidate shortlist for structural follow-up
 
-**Status:** provisional prioritisation for rapid structural screening; not a validated target ranking and not a commitment to dock all eight.
+**Status:** final biological shortlist; eight candidates were retained for integrated prioritisation, while detailed structural case studies were deliberately limited to AKT1 and SCN10A.
 
 ## Selection decision
 
@@ -49,7 +49,17 @@ All values below are group means from the supplied FPKM table (three CFA and thr
 
 These small-to-moderate descriptive contrasts were not used as proof of pain relevance. The original notebook does not preserve a reproducible 53-to-25 ranking formula or the decisive GO rank for each GO-supported entry. The literature assessment was performed after the original selection and must not be retroactively described as the original selection rule.
 
-## Rapid structural triage: what to check next
+## Final structural scope and rationale
+
+The eight candidates remain part of the broader biological assessment. Detailed structural case studies were limited to **AKT1** and **SCN10A** because the aim was to conduct two interpretable, carefully documented structural investigations rather than apply docking indiscriminately to every candidate. The remaining six candidates (FGF13, GRIN1, TGFB1, NTRK2, MTOR and SLC8A3) remain included in transcriptomic, pathway, PPI and literature-based interpretation; they were not rejected as biologically irrelevant.
+
+The two completed case studies produced distinct validation outcomes:
+- **AKT1–capivasertib (4GV1):** successful redocking; symmetry-corrected heavy-atom RMSD **0.440 Å**.
+- **SCN10A–A-803467 (7WE4):** unsuccessful redocking; symmetry-corrected heavy-atom RMSD **15.744 Å**. The crystallographic reference ligand reconstruction was independently verified (PDB–SDF RMSD **0.000 Å**).
+
+The SCN10A docking result is reported as a protocol-specific pose-recovery failure. It does not invalidate SCN10A's biological prioritisation. MAPK3 remains the earlier structural benchmark and is outside the eight-candidate shortlist.
+
+## Rapid structural triage: completed scope
 
 For each of the eight, inspect the exact PDB entity and chain, construct boundaries, species, sequence identity and coverage against mouse UniProt, missing residues, mutations, biological assembly, ligand identity and pocket relevance. For membrane proteins and complexes, preserve biologically relevant subunits and membrane context. For human structures, map candidate pocket residues to mouse sequence and report conservation.
 
@@ -90,4 +100,4 @@ Do not treat the PDB leads above as final receptor choices. In particular:
 
 The shortlist is a **working hypothesis for efficient follow-up**, not a claim that these eight are validated therapeutic targets. The source dataset has three samples per group and supplied FPKM values; these contrasts are descriptive. Literature from other species, CFA sites, timepoints, tissues and pain models provides context, not validation of GSE283287. Transcript abundance is not protein abundance, phosphorylation, channel current or activity. AlphaFold confidence is not biological validation. Docking does not prove binding, efficacy or causality.
 
-The next decision is not “dock all eight.” It is to finish the structure/sequence/pocket audit and select the subset with both a defensible biological question and a structurally interpretable site.
+The structural follow-up decision is complete: AKT1 and SCN10A were selected for detailed case studies. The remaining six candidates are retained for biological interpretation without forced docking.
