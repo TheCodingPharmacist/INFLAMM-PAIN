@@ -1,0 +1,97 @@
+2026-12-16 18:59:58,795 INFO [1/24] Scn10a
+2026-12-16 19:00:00,036 WARNING POST https://search.rcsb.org/rcsbsearch/v2/query try 1: 400 Client Error: Bad Request for url: https://search.rcsb.org/rcsbsearch/v2/query
+2026-12-16 19:00:01,306 WARNING POST https://search.rcsb.org/rcsbsearch/v2/query try 2: 400 Client Error: Bad Request for url: https://search.rcsb.org/rcsbsearch/v2/query
+2026-12-16 19:00:03,874 WARNING POST https://search.rcsb.org/rcsbsearch/v2/query try 3: 400 Client Error: Bad Request for url: https://search.rcsb.org/rcsbsearch/v2/query
+2026-12-16 19:00:06,881 INFO [2/24] Fgf13
+2026-12-16 19:00:07,155 WARNING POST https://search.rcsb.org/rcsbsearch/v2/query try 1: 400 Client Error: Bad Request for url: https://search.rcsb.org/rcsbsearch/v2/query
+2026-12-16 19:00:08,911 WARNING POST https://search.rcsb.org/rcsbsearch/v2/query try 2: 400 Client Error: Bad Request for url: https://search.rcsb.org/rcsbsearch/v2/query
+2026-12-16 19:00:11,192 WARNING POST https://search.rcsb.org/rcsbsearch/v2/query try 3: 400 Client Error: Bad Request for url: https://search.rcsb.org/rcsbsearch/v2/query
+2026-12-16 19:00:14,199 INFO [3/24] Ngfr
+2026-12-16 19:00:14,586 WARNING POST https://search.rcsb.org/rcsbsearch/v2/query try 1: 400 Client Error: Bad Request for url: https://search.rcsb.org/rcsbsearch/v2/query
+2026-12-16 19:00:15,885 WARNING POST https://search.rcsb.org/rcsbsearch/v2/query try 2: 400 Client Error: Bad Request for url: https://search.rcsb.org/rcsbsearch/v2/query
+2026-12-16 19:00:18,161 WARNING POST https://search.rcsb.org/rcsbsearch/v2/query try 3: 400 Client Error: Bad Request for url: https://search.rcsb.org/rcsbsearch/v2/query
+2026-12-16 19:00:21,165 INFO [4/24] Grin1
+2026-12-16 19:00:21,434 WARNING POST https://search.rcsb.org/rcsbsearch/v2/query try 1: 400 Client Error: Bad Request for url: https://search.rcsb.org/rcsbsearch/v2/query
+2026-12-16 19:00:22,711 WARNING POST https://search.rcsb.org/rcsbsearch/v2/query try 2: 400 Client Error: Bad Request for url: https://search.rcsb.org/rcsbsearch/v2/query
+2026-12-16 19:00:25,074 WARNING POST https://search.rcsb.org/rcsbsearch/v2/query try 3: 400 Client Error: Bad Request for url: https://search.rcsb.org/rcsbsearch/v2/query
+2026-12-16 19:00:28,081 INFO [5/24] Ntrk2
+2026-12-16 19:00:28,351 WARNING POST https://search.rcsb.org/rcsbsearch/v2/query try 1: 400 Client Error: Bad Request for url: https://search.rcsb.org/rcsbsearch/v2/query
+2026-12-16 19:00:29,626 WARNING POST https://search.rcsb.org/rcsbsearch/v2/query try 2: 400 Client Error: Bad Request for url: https://search.rcsb.org/rcsbsearch/v2/query
+2026-12-16 19:00:31,901 WARNING POST https://search.rcsb.org/rcsbsearch/v2/query try 3: 400 Client Error: Bad Request for url: https://search.rcsb.org/rcsbsearch/v2/query
+2026-12-16 19:00:34,906 INFO [6/24] Edn1
+2026-12-16 19:00:35,181 WARNING POST https://search.rcsb.org/rcsbsearch/v2/query try 1: 400 Client Error: Bad Request for url: https://search.rcsb.org/rcsbsearch/v2/query
+2026-12-16 19:00:36,454 WARNING POST https://search.rcsb.org/rcsbsearch/v2/query try 2: 400 Client Error: Bad Request for url: https://search.rcsb.org/rcsbsearch/v2/query
+2026-12-16 19:00:39,076 WARNING POST https://search.rcsb.org/rcsbsearch/v2/query try 3: 400 Client Error: Bad Request for url: https://search.rcsb.org/rcsbsearch/v2/query
+2026-12-16 19:00:42,081 INFO [7/24] Tgfb1
+2026-12-16 19:00:42,350 WARNING POST https://search.rcsb.org/rcsbsearch/v2/query try 1: 400 Client Error: Bad Request for url: https://search.rcsb.org/rcsbsearch/v2/query
+2026-12-16 19:00:43,622 WARNING POST https://search.rcsb.org/rcsbsearch/v2/query try 2: 400 Client Error: Bad Request for url: https://search.rcsb.org/rcsbsearch/v2/query
+2026-12-16 19:00:45,898 WARNING POST https://search.rcsb.org/rcsbsearch/v2/query try 3: 400 Client Error: Bad Request for url: https://search.rcsb.org/rcsbsearch/v2/query
+2026-12-16 19:00:48,906 INFO [8/24] Map2k1
+2026-12-16 19:00:49,177 WARNING POST https://search.rcsb.org/rcsbsearch/v2/query try 1: 400 Client Error: Bad Request for url: https://search.rcsb.org/rcsbsearch/v2/query
+2026-12-16 19:00:50,454 WARNING POST https://search.rcsb.org/rcsbsearch/v2/query try 2: 400 Client Error: Bad Request for url: https://search.rcsb.org/rcsbsearch/v2/query
+2026-12-16 19:00:52,725 WARNING POST https://search.rcsb.org/rcsbsearch/v2/query try 3: 400 Client Error: Bad Request for url: https://search.rcsb.org/rcsbsearch/v2/query
+2026-12-16 19:00:55,730 INFO [9/24] Prkaca
+2026-12-16 19:00:55,998 WARNING POST https://search.rcsb.org/rcsbsearch/v2/query try 1: 400 Client Error: Bad Request for url: https://search.rcsb.org/rcsbsearch/v2/query
+2026-12-16 19:00:57,267 WARNING POST https://search.rcsb.org/rcsbsearch/v2/query try 2: 400 Client Error: Bad Request for url: https://search.rcsb.org/rcsbsearch/v2/query
+2026-12-16 19:00:59,537 WARNING POST https://search.rcsb.org/rcsbsearch/v2/query try 3: 400 Client Error: Bad Request for url: https://search.rcsb.org/rcsbsearch/v2/query
+2026-12-16 19:01:02,546 INFO [10/24] Ppp3ca
+2026-12-16 19:01:02,817 WARNING POST https://search.rcsb.org/rcsbsearch/v2/query try 1: 400 Client Error: Bad Request for url: https://search.rcsb.org/rcsbsearch/v2/query
+2026-12-16 19:01:04,092 WARNING POST https://search.rcsb.org/rcsbsearch/v2/query try 2: 400 Client Error: Bad Request for url: https://search.rcsb.org/rcsbsearch/v2/query
+2026-12-16 19:01:06,723 WARNING POST https://search.rcsb.org/rcsbsearch/v2/query try 3: 400 Client Error: Bad Request for url: https://search.rcsb.org/rcsbsearch/v2/query
+2026-12-16 19:01:09,731 INFO [11/24] Rac1
+2026-12-16 19:01:10,004 WARNING POST https://search.rcsb.org/rcsbsearch/v2/query try 1: 400 Client Error: Bad Request for url: https://search.rcsb.org/rcsbsearch/v2/query
+2026-12-16 19:01:11,279 WARNING POST https://search.rcsb.org/rcsbsearch/v2/query try 2: 400 Client Error: Bad Request for url: https://search.rcsb.org/rcsbsearch/v2/query
+2026-12-16 19:01:13,570 WARNING POST https://search.rcsb.org/rcsbsearch/v2/query try 3: 400 Client Error: Bad Request for url: https://search.rcsb.org/rcsbsearch/v2/query
+2026-12-16 19:01:16,579 INFO [12/24] Src
+2026-12-16 19:01:16,849 WARNING POST https://search.rcsb.org/rcsbsearch/v2/query try 1: 400 Client Error: Bad Request for url: https://search.rcsb.org/rcsbsearch/v2/query
+2026-12-16 19:01:18,124 WARNING POST https://search.rcsb.org/rcsbsearch/v2/query try 2: 400 Client Error: Bad Request for url: https://search.rcsb.org/rcsbsearch/v2/query
+2026-12-16 19:01:20,828 WARNING POST https://search.rcsb.org/rcsbsearch/v2/query try 3: 400 Client Error: Bad Request for url: https://search.rcsb.org/rcsbsearch/v2/query
+2026-12-16 19:01:23,835 INFO [13/24] Akt1
+2026-12-16 19:01:24,109 WARNING POST https://search.rcsb.org/rcsbsearch/v2/query try 1: 400 Client Error: Bad Request for url: https://search.rcsb.org/rcsbsearch/v2/query
+2026-12-16 19:01:25,385 WARNING POST https://search.rcsb.org/rcsbsearch/v2/query try 2: 400 Client Error: Bad Request for url: https://search.rcsb.org/rcsbsearch/v2/query
+2026-12-16 19:01:28,086 WARNING POST https://search.rcsb.org/rcsbsearch/v2/query try 3: 400 Client Error: Bad Request for url: https://search.rcsb.org/rcsbsearch/v2/query
+2026-12-16 19:01:31,092 INFO [14/24] Mtor
+2026-12-16 19:01:31,363 WARNING POST https://search.rcsb.org/rcsbsearch/v2/query try 1: 400 Client Error: Bad Request for url: https://search.rcsb.org/rcsbsearch/v2/query
+2026-12-16 19:01:32,634 WARNING POST https://search.rcsb.org/rcsbsearch/v2/query try 2: 400 Client Error: Bad Request for url: https://search.rcsb.org/rcsbsearch/v2/query
+2026-12-16 19:01:34,915 WARNING POST https://search.rcsb.org/rcsbsearch/v2/query try 3: 400 Client Error: Bad Request for url: https://search.rcsb.org/rcsbsearch/v2/query
+2026-12-16 19:01:37,924 INFO [15/24] Pten
+2026-12-16 19:01:38,200 WARNING POST https://search.rcsb.org/rcsbsearch/v2/query try 1: 400 Client Error: Bad Request for url: https://search.rcsb.org/rcsbsearch/v2/query
+2026-12-16 19:01:39,925 WARNING POST https://search.rcsb.org/rcsbsearch/v2/query try 2: 400 Client Error: Bad Request for url: https://search.rcsb.org/rcsbsearch/v2/query
+2026-12-16 19:01:42,205 WARNING POST https://search.rcsb.org/rcsbsearch/v2/query try 3: 400 Client Error: Bad Request for url: https://search.rcsb.org/rcsbsearch/v2/query
+2026-12-16 19:01:45,212 INFO [16/24] Braf
+2026-12-16 19:01:45,481 WARNING POST https://search.rcsb.org/rcsbsearch/v2/query try 1: 400 Client Error: Bad Request for url: https://search.rcsb.org/rcsbsearch/v2/query
+2026-12-16 19:01:46,982 WARNING POST https://search.rcsb.org/rcsbsearch/v2/query try 2: 400 Client Error: Bad Request for url: https://search.rcsb.org/rcsbsearch/v2/query
+2026-12-16 19:01:49,263 WARNING POST https://search.rcsb.org/rcsbsearch/v2/query try 3: 400 Client Error: Bad Request for url: https://search.rcsb.org/rcsbsearch/v2/query
+2026-12-16 19:01:52,271 INFO [17/24] Fgfr1
+2026-12-16 19:01:52,820 WARNING POST https://search.rcsb.org/rcsbsearch/v2/query try 1: 400 Client Error: Bad Request for url: https://search.rcsb.org/rcsbsearch/v2/query
+2026-12-16 19:01:54,097 WARNING POST https://search.rcsb.org/rcsbsearch/v2/query try 2: 400 Client Error: Bad Request for url: https://search.rcsb.org/rcsbsearch/v2/query
+2026-12-16 19:01:56,372 WARNING POST https://search.rcsb.org/rcsbsearch/v2/query try 3: 400 Client Error: Bad Request for url: https://search.rcsb.org/rcsbsearch/v2/query
+2026-12-16 19:01:59,381 INFO [18/24] Ephb2
+2026-12-16 19:01:59,654 WARNING POST https://search.rcsb.org/rcsbsearch/v2/query try 1: 400 Client Error: Bad Request for url: https://search.rcsb.org/rcsbsearch/v2/query
+2026-12-16 19:02:00,925 WARNING POST https://search.rcsb.org/rcsbsearch/v2/query try 2: 400 Client Error: Bad Request for url: https://search.rcsb.org/rcsbsearch/v2/query
+2026-12-16 19:02:03,197 WARNING POST https://search.rcsb.org/rcsbsearch/v2/query try 3: 400 Client Error: Bad Request for url: https://search.rcsb.org/rcsbsearch/v2/query
+2026-12-16 19:02:06,210 INFO [19/24] Epha4
+2026-12-16 19:02:06,786 WARNING POST https://search.rcsb.org/rcsbsearch/v2/query try 1: 400 Client Error: Bad Request for url: https://search.rcsb.org/rcsbsearch/v2/query
+2026-12-16 19:02:08,065 WARNING POST https://search.rcsb.org/rcsbsearch/v2/query try 2: 400 Client Error: Bad Request for url: https://search.rcsb.org/rcsbsearch/v2/query
+2026-12-16 19:02:10,340 WARNING POST https://search.rcsb.org/rcsbsearch/v2/query try 3: 400 Client Error: Bad Request for url: https://search.rcsb.org/rcsbsearch/v2/query
+2026-12-16 19:02:13,344 INFO [20/24] Slc8a3
+2026-12-16 19:02:13,637 WARNING POST https://search.rcsb.org/rcsbsearch/v2/query try 1: 400 Client Error: Bad Request for url: https://search.rcsb.org/rcsbsearch/v2/query
+2026-12-16 19:02:14,908 WARNING POST https://search.rcsb.org/rcsbsearch/v2/query try 2: 400 Client Error: Bad Request for url: https://search.rcsb.org/rcsbsearch/v2/query
+2026-12-16 19:02:17,178 WARNING POST https://search.rcsb.org/rcsbsearch/v2/query try 3: 400 Client Error: Bad Request for url: https://search.rcsb.org/rcsbsearch/v2/query
+2026-12-16 19:02:20,181 INFO [21/24] Kcnj11
+2026-12-16 19:02:20,927 WARNING POST https://search.rcsb.org/rcsbsearch/v2/query try 1: 400 Client Error: Bad Request for url: https://search.rcsb.org/rcsbsearch/v2/query
+2026-12-16 19:02:22,198 WARNING POST https://search.rcsb.org/rcsbsearch/v2/query try 2: 400 Client Error: Bad Request for url: https://search.rcsb.org/rcsbsearch/v2/query
+2026-12-16 19:02:24,473 WARNING POST https://search.rcsb.org/rcsbsearch/v2/query try 3: 400 Client Error: Bad Request for url: https://search.rcsb.org/rcsbsearch/v2/query
+2026-12-16 19:02:27,478 INFO [22/24] Cplx1
+2026-12-16 19:02:27,747 WARNING POST https://search.rcsb.org/rcsbsearch/v2/query try 1: 400 Client Error: Bad Request for url: https://search.rcsb.org/rcsbsearch/v2/query
+2026-12-16 19:02:29,025 WARNING POST https://search.rcsb.org/rcsbsearch/v2/query try 2: 400 Client Error: Bad Request for url: https://search.rcsb.org/rcsbsearch/v2/query
+2026-12-16 19:02:31,299 WARNING POST https://search.rcsb.org/rcsbsearch/v2/query try 3: 400 Client Error: Bad Request for url: https://search.rcsb.org/rcsbsearch/v2/query
+2026-12-16 19:02:34,307 INFO [23/24] Snapin
+2026-12-16 19:02:34,995 WARNING POST https://search.rcsb.org/rcsbsearch/v2/query try 1: 400 Client Error: Bad Request for url: https://search.rcsb.org/rcsbsearch/v2/query
+2026-12-16 19:02:36,274 WARNING POST https://search.rcsb.org/rcsbsearch/v2/query try 2: 400 Client Error: Bad Request for url: https://search.rcsb.org/rcsbsearch/v2/query
+2026-12-16 19:02:38,552 WARNING POST https://search.rcsb.org/rcsbsearch/v2/query try 3: 400 Client Error: Bad Request for url: https://search.rcsb.org/rcsbsearch/v2/query
+2026-12-16 19:02:41,559 INFO [24/24] Kif5a
+2026-12-16 19:02:41,839 WARNING POST https://search.rcsb.org/rcsbsearch/v2/query try 1: 400 Client Error: Bad Request for url: https://search.rcsb.org/rcsbsearch/v2/query
+2026-12-16 19:02:43,111 WARNING POST https://search.rcsb.org/rcsbsearch/v2/query try 2: 400 Client Error: Bad Request for url: https://search.rcsb.org/rcsbsearch/v2/query
+2026-12-16 19:02:45,386 WARNING POST https://search.rcsb.org/rcsbsearch/v2/query try 3: 400 Client Error: Bad Request for url: https://search.rcsb.org/rcsbsearch/v2/query
+2026-12-16 19:02:48,390 INFO Completed 24 targets; 0 sequence-hit entities

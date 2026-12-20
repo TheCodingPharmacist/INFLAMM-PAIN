@@ -1,0 +1,122 @@
+{
+  "Scn10a": {
+    "sequence_length": 1958,
+    "mouse_query": null,
+    "entity_metadata": []
+  },
+  "Fgf13": {
+    "sequence_length": 245,
+    "mouse_query": null,
+    "entity_metadata": []
+  },
+  "Ngfr": {
+    "sequence_length": 427,
+    "mouse_query": null,
+    "entity_metadata": []
+  },
+  "Grin1": {
+    "sequence_length": 938,
+    "mouse_query": null,
+    "entity_metadata": []
+  },
+  "Ntrk2": {
+    "sequence_length": 821,
+    "mouse_query": null,
+    "entity_metadata": []
+  },
+  "Edn1": {
+    "sequence_length": 202,
+    "mouse_query": null,
+    "entity_metadata": []
+  },
+  "Tgfb1": {
+    "sequence_length": 390,
+    "mouse_query": null,
+    "entity_metadata": []
+  },
+  "Map2k1": {
+    "sequence_length": 393,
+    "mouse_query": null,
+    "entity_metadata": []
+  },
+  "Prkaca": {
+    "sequence_length": 351,
+    "mouse_query": null,
+    "entity_metadata": []
+  },
+  "Ppp3ca": {
+    "sequence_length": 521,
+    "mouse_query": null,
+    "entity_metadata": []
+  },
+  "Rac1": {
+    "sequence_length": 192,
+    "mouse_query": null,
+    "entity_metadata": []
+  },
+  "Src": {
+    "sequence_length": 535,
+    "mouse_query": null,
+    "entity_metadata": []
+  },
+  "Akt1": {
+    "sequence_length": 480,
+    "mouse_query": null,
+    "entity_metadata": []
+  },
+  "Mtor": {
+    "sequence_length": 2549,
+    "mouse_query": null,
+    "entity_metadata": []
+  },
+  "Pten": {
+    "sequence_length": 403,
+    "mouse_query": null,
+    "entity_metadata": []
+  },
+  "Braf": {
+    "sequence_length": 751,
+    "mouse_query": null,
+    "entity_metadata": []
+  },
+  "Fgfr1": {
+    "sequence_length": 822,
+    "mouse_query": null,
+    "entity_metadata": []
+  },
+  "Ephb2": {
+    "sequence_length": 986,
+    "mouse_query": null,
+    "entity_metadata": []
+  },
+  "Epha4": {
+    "sequence_length": 986,
+    "mouse_query": null,
+    "entity_metadata": []
+  },
+  "Slc8a3": {
+    "sequence_length": 928,
+    "mouse_query": null,
+    "entity_metadata": []
+  },
+  "Kcnj11": {
+    "sequence_length": 390,
+    "mouse_query": null,
+    "entity_metadata": []
+  },
+  "Cplx1": {
+    "sequence_length": 134,
+    "mouse_query": null,
+    "entity_metadata": []
+  },
+  "Snapin": {
+    "sequence_length": 136,
+    "mouse_query": null,
+    "entity_metadata": []
+  },
+  "Kif5a": {
+    "sequence_length": 1027,
+    "mouse_query": null,
+    "entity_metadata": []
+  }
+}

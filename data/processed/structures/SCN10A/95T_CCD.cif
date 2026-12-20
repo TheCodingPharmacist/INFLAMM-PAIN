@@ -1,0 +1,167 @@
+data_95T
+# 
+_chem_comp.id                                    95T 
+_chem_comp.name                                  "5-(4-chlorophenyl)-~{N}-(3,5-dimethoxyphenyl)furan-2-carboxamide" 
+_chem_comp.type                                  non-polymer 
+_chem_comp.pdbx_type                             HETAIN 
+_chem_comp.formula                               "C19 H16 Cl N O4" 
+_chem_comp.mon_nstd_parent_comp_id               ? 
+_chem_comp.pdbx_synonyms                         ? 
+_chem_comp.pdbx_formal_charge                    0 
+_chem_comp.pdbx_initial_date                     2022-01-04 
+_chem_comp.pdbx_modified_date                    2022-07-29 
+_chem_comp.pdbx_ambiguous_flag                   N 
+_chem_comp.pdbx_release_status                   REL 
+_chem_comp.pdbx_replaced_by                      ? 
+_chem_comp.pdbx_replaces                         ? 
+_chem_comp.formula_weight                        357.788 
+_chem_comp.one_letter_code                       ? 
+_chem_comp.three_letter_code                     95T 
+_chem_comp.pdbx_model_coordinates_details        ? 
+_chem_comp.pdbx_model_coordinates_missing_flag   N 
+_chem_comp.pdbx_ideal_coordinates_details        Corina 
+_chem_comp.pdbx_ideal_coordinates_missing_flag   N 
+_chem_comp.pdbx_model_coordinates_db_code        7WE4 
+_chem_comp.pdbx_subcomponent_list                ? 
+_chem_comp.pdbx_processing_site                  PDBJ 
+# 
+loop_
+_chem_comp_atom.comp_id 
+_chem_comp_atom.atom_id 
+_chem_comp_atom.alt_atom_id 
+_chem_comp_atom.type_symbol 
+_chem_comp_atom.charge 
+_chem_comp_atom.pdbx_align 
+_chem_comp_atom.pdbx_aromatic_flag 
+_chem_comp_atom.pdbx_leaving_atom_flag 
+_chem_comp_atom.pdbx_stereo_config 
+_chem_comp_atom.model_Cartn_x 
+_chem_comp_atom.model_Cartn_y 
+_chem_comp_atom.model_Cartn_z 
+_chem_comp_atom.pdbx_model_Cartn_x_ideal 
+_chem_comp_atom.pdbx_model_Cartn_y_ideal 
+_chem_comp_atom.pdbx_model_Cartn_z_ideal 
+_chem_comp_atom.pdbx_component_atom_id 
+_chem_comp_atom.pdbx_component_comp_id 
+_chem_comp_atom.pdbx_ordinal 
+95T C10 C1  C  0 1 Y N N 133.897 136.200 130.044 3.893  0.451  0.100  C10 95T 1  
+95T C13 C2  C  0 1 N N N 138.006 133.881 128.500 -1.023 1.249  0.209  C13 95T 2  
+95T C15 C3  C  0 1 Y N N 138.779 136.717 127.105 -3.349 -1.461 0.271  C15 95T 3  
+95T C17 C4  C  0 1 Y N N 141.520 136.793 126.654 -5.118 0.539  -0.484 C17 95T 4  
+95T C20 C5  C  0 1 Y N N 132.708 135.765 130.514 5.080  1.157  0.305  C20 95T 5  
+95T C21 C6  C  0 1 Y N N 133.293 138.399 130.543 5.162  -1.527 -0.399 C21 95T 6  
+95T C22 C7  C  0 1 Y N N 131.779 136.644 130.947 6.293  0.519  0.156  C22 95T 7  
+95T C24 C8  C  0 1 N N N 139.065 140.047 126.513 -6.602 -3.105 0.627  C24 95T 8  
+95T CL1 CL1 CL 0 0 N N N 130.845 139.096 131.494 7.867  -1.617 -0.382 CL1 95T 9  
+95T O02 O1  O  0 1 Y N N 136.059 135.343 129.147 1.385  0.561  0.078  O02 95T 10 
+95T O03 O2  O  0 1 N N N 138.497 138.836 126.270 -5.185 -2.923 0.650  O03 95T 11 
+95T O04 O3  O  0 1 N N N 142.892 136.785 126.429 -5.986 1.517  -0.854 O04 95T 12 
+95T O05 O4  O  0 1 N N N 138.349 132.797 128.756 -1.799 2.159  0.433  O05 95T 13 
+95T N06 N1  N  0 1 N N N 139.128 134.480 127.910 -1.491 0.029  -0.121 N06 95T 14 
+95T C07 C9  C  0 1 Y N N 134.898 135.177 129.661 2.590  1.130  0.252  C07 95T 15 
+95T C08 C10 C  0 1 Y N N 139.574 135.679 127.387 -2.868 -0.217 -0.113 C08 95T 16 
+95T C09 C11 C  0 1 Y N N 136.631 134.244 128.984 0.421  1.479  0.300  C09 95T 17 
+95T C11 C12 C  0 1 Y N N 134.649 133.895 129.933 2.410  2.440  0.593  C11 95T 18 
+95T C12 C13 C  0 1 Y N N 135.795 133.278 129.475 1.031  2.671  0.626  C12 95T 19 
+95T C14 C14 C  0 1 Y N N 140.915 135.708 127.158 -3.754 0.783  -0.491 C14 95T 20 
+95T C16 C15 C  0 1 Y N N 139.355 137.821 126.563 -4.714 -1.706 0.273  C16 95T 21 
+95T C18 C16 C  0 1 Y N N 140.719 137.869 126.336 -5.598 -0.708 -0.110 C18 95T 22 
+95T C19 C17 C  0 1 Y N N 134.215 137.516 130.076 3.943  -0.900 -0.254 C19 95T 23 
+95T C23 C18 C  0 1 Y N N 132.067 137.961 130.943 6.336  -0.820 -0.196 C23 95T 24 
+95T C25 C19 C  0 1 N N N 143.769 136.797 127.508 -7.378 1.196  -0.823 C25 95T 25 
+95T H1  H1  H  0 1 N N N 137.718 136.679 127.301 -2.660 -2.239 0.565  H1  95T 26 
+95T H2  H2  H  0 1 N N N 132.499 134.706 130.544 5.048  2.201  0.578  H2  95T 27 
+95T H3  H3  H  0 1 N N N 133.533 139.451 130.597 5.202  -2.571 -0.673 H3  95T 28 
+95T H4  H4  H  0 1 N N N 130.817 136.296 131.292 7.212  1.064  0.314  H4  95T 29 
+95T H5  H5  H  0 1 N N N 138.349 140.845 126.267 -6.843 -4.119 0.949  H5  95T 30 
+95T H6  H6  H  0 1 N N N 139.340 140.116 127.576 -7.071 -2.389 1.301  H6  95T 31 
+95T H7  H7  H  0 1 N N N 139.967 140.160 125.893 -6.973 -2.948 -0.386 H7  95T 32 
+95T H8  H8  H  0 1 N N N 139.862 133.804 127.845 -0.873 -0.678 -0.364 H8  95T 33 
+95T H9  H9  H  0 1 N N N 133.777 133.454 130.393 3.187  3.162  0.798  H9  95T 34 
+95T H10 H10 H  0 1 N N N 135.997 132.217 129.500 0.540  3.603  0.861  H10 95T 35 
+95T H11 H11 H  0 1 N N N 141.507 134.835 127.388 -3.380 1.751  -0.791 H11 95T 36 
+95T H12 H12 H  0 1 N N N 141.160 138.756 125.906 -6.661 -0.899 -0.108 H12 95T 37 
+95T H13 H13 H  0 1 N N N 135.182 137.857 129.737 3.028  -1.451 -0.413 H13 95T 38 
+95T H14 H14 H  0 1 N N N 144.805 136.788 127.139 -7.573 0.362  -1.496 H14 95T 39 
+95T H15 H15 H  0 1 N N N 143.601 137.704 128.107 -7.664 0.918  0.192  H15 95T 40 
+95T H16 H16 H  0 1 N N N 143.595 135.908 128.132 -7.958 2.062  -1.140 H16 95T 41 
+# 
+loop_
+_chem_comp_bond.comp_id 
+_chem_comp_bond.atom_id_1 
+_chem_comp_bond.atom_id_2 
+_chem_comp_bond.value_order 
+_chem_comp_bond.pdbx_aromatic_flag 
+_chem_comp_bond.pdbx_stereo_config 
+_chem_comp_bond.pdbx_ordinal 
+95T O03 C24 SING N N 1  
+95T O03 C16 SING N N 2  
+95T C18 C16 DOUB Y N 3  
+95T C18 C17 SING Y N 4  
+95T O04 C17 SING N N 5  
+95T O04 C25 SING N N 6  
+95T C16 C15 SING Y N 7  
+95T C17 C14 DOUB Y N 8  
+95T C15 C08 DOUB Y N 9  
+95T C14 C08 SING Y N 10 
+95T C08 N06 SING N N 11 
+95T N06 C13 SING N N 12 
+95T C13 O05 DOUB N N 13 
+95T C13 C09 SING N N 14 
+95T C09 O02 SING Y N 15 
+95T C09 C12 DOUB Y N 16 
+95T O02 C07 SING Y N 17 
+95T C12 C11 SING Y N 18 
+95T C07 C11 DOUB Y N 19 
+95T C07 C10 SING N N 20 
+95T C10 C19 DOUB Y N 21 
+95T C10 C20 SING Y N 22 
+95T C19 C21 SING Y N 23 
+95T C20 C22 DOUB Y N 24 
+95T C21 C23 DOUB Y N 25 
+95T C23 C22 SING Y N 26 
+95T C23 CL1 SING N N 27 
+95T C15 H1  SING N N 28 
+95T C20 H2  SING N N 29 
+95T C21 H3  SING N N 30 
+95T C22 H4  SING N N 31 
+95T C24 H5  SING N N 32 
+95T C24 H6  SING N N 33 
+95T C24 H7  SING N N 34 
+95T N06 H8  SING N N 35 
+95T C11 H9  SING N N 36 
+95T C12 H10 SING N N 37 
+95T C14 H11 SING N N 38 
+95T C18 H12 SING N N 39 
+95T C19 H13 SING N N 40 
+95T C25 H14 SING N N 41 
+95T C25 H15 SING N N 42 
+95T C25 H16 SING N N 43 
+# 
+loop_
+_pdbx_chem_comp_descriptor.comp_id 
+_pdbx_chem_comp_descriptor.type 
+_pdbx_chem_comp_descriptor.program 
+_pdbx_chem_comp_descriptor.program_version 
+_pdbx_chem_comp_descriptor.descriptor 
+95T InChI            InChI                1.03  "InChI=1S/C19H16ClNO4/c1-23-15-9-14(10-16(11-15)24-2)21-19(22)18-8-7-17(25-18)12-3-5-13(20)6-4-12/h3-11H,1-2H3,(H,21,22)" 
+95T InChIKey         InChI                1.03  VHKBTPQDHDSBSP-UHFFFAOYSA-N                                                                                               
+95T SMILES_CANONICAL CACTVS               3.385 "COc1cc(NC(=O)c2oc(cc2)c3ccc(Cl)cc3)cc(OC)c1"                                                                             
+95T SMILES           CACTVS               3.385 "COc1cc(NC(=O)c2oc(cc2)c3ccc(Cl)cc3)cc(OC)c1"                                                                             
+95T SMILES_CANONICAL "OpenEye OEToolkits" 2.0.7 "COc1cc(cc(c1)OC)NC(=O)c2ccc(o2)c3ccc(cc3)Cl"                                                                             
+95T SMILES           "OpenEye OEToolkits" 2.0.7 "COc1cc(cc(c1)OC)NC(=O)c2ccc(o2)c3ccc(cc3)Cl"                                                                             
+# 
+_pdbx_chem_comp_identifier.comp_id           95T 
+_pdbx_chem_comp_identifier.type              "SYSTEMATIC NAME" 
+_pdbx_chem_comp_identifier.program           "OpenEye OEToolkits" 
+_pdbx_chem_comp_identifier.program_version   2.0.7 
+_pdbx_chem_comp_identifier.identifier        "5-(4-chlorophenyl)-~{N}-(3,5-dimethoxyphenyl)furan-2-carboxamide" 
+# 
+loop_
+_pdbx_chem_comp_audit.comp_id 
+_pdbx_chem_comp_audit.action_type 
+_pdbx_chem_comp_audit.date 
+_pdbx_chem_comp_audit.processing_site 
+95T "Create component" 2022-01-04 PDBJ 
+95T "Initial release"  2022-08-03 RCSB 
+# 

@@ -1,0 +1,3 @@
+Interaction,Protein_residue,Protein_position,Ligand_residue,Ligand_position,Distance_A
+Hydrophobic contacts,ALA,177,0XZ,501,3.7654495083588624
+Hydrophobic contacts,LYS,179,0XZ,501,3.7002267498087194

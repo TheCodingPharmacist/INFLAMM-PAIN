@@ -1,0 +1,25 @@
+gene_symbol,mouse_uniprot_accession,query_sequence_length,query_status,all_sequence_hits,preliminary_qualifying_hits,best_pdb_id,best_entity,best_species,best_identity_pct,best_coverage_pct,ligand_assessment,redocking_opportunity
+Scn10a,Q6QIY3,1958,Sequence query failed or sequence missing,0,0,None found at preliminary cutoff,NA,NA,NA,NA,Pending detailed ligand-instance review,Undetermined; no docking performed
+Fgf13,P70377,245,Sequence query failed or sequence missing,0,0,None found at preliminary cutoff,NA,NA,NA,NA,Pending detailed ligand-instance review,Undetermined; no docking performed
+Ngfr,Q9Z0W1,427,Sequence query failed or sequence missing,0,0,None found at preliminary cutoff,NA,NA,NA,NA,Pending detailed ligand-instance review,Undetermined; no docking performed
+Grin1,P35438,938,Sequence query failed or sequence missing,0,0,None found at preliminary cutoff,NA,NA,NA,NA,Pending detailed ligand-instance review,Undetermined; no docking performed
+Ntrk2,P15209,821,Sequence query failed or sequence missing,0,0,None found at preliminary cutoff,NA,NA,NA,NA,Pending detailed ligand-instance review,Undetermined; no docking performed
+Edn1,P22387,202,Sequence query failed or sequence missing,0,0,None found at preliminary cutoff,NA,NA,NA,NA,Pending detailed ligand-instance review,Undetermined; no docking performed
+Tgfb1,P04202,390,Sequence query failed or sequence missing,0,0,None found at preliminary cutoff,NA,NA,NA,NA,Pending detailed ligand-instance review,Undetermined; no docking performed
+Map2k1,P31938,393,Sequence query failed or sequence missing,0,0,None found at preliminary cutoff,NA,NA,NA,NA,Pending detailed ligand-instance review,Undetermined; no docking performed
+Prkaca,P05132,351,Sequence query failed or sequence missing,0,0,None found at preliminary cutoff,NA,NA,NA,NA,Pending detailed ligand-instance review,Undetermined; no docking performed
+Ppp3ca,P63328,521,Sequence query failed or sequence missing,0,0,None found at preliminary cutoff,NA,NA,NA,NA,Pending detailed ligand-instance review,Undetermined; no docking performed
+Rac1,P63001,192,Sequence query failed or sequence missing,0,0,None found at preliminary cutoff,NA,NA,NA,NA,Pending detailed ligand-instance review,Undetermined; no docking performed
+Src,P05480,535,Sequence query failed or sequence missing,0,0,None found at preliminary cutoff,NA,NA,NA,NA,Pending detailed ligand-instance review,Undetermined; no docking performed
+Akt1,P31750,480,Sequence query failed or sequence missing,0,0,None found at preliminary cutoff,NA,NA,NA,NA,Pending detailed ligand-instance review,Undetermined; no docking performed
+Mtor,Q9JLN9,2549,Sequence query failed or sequence missing,0,0,None found at preliminary cutoff,NA,NA,NA,NA,Pending detailed ligand-instance review,Undetermined; no docking performed
+Pten,O08586,403,Sequence query failed or sequence missing,0,0,None found at preliminary cutoff,NA,NA,NA,NA,Pending detailed ligand-instance review,Undetermined; no docking performed
+Braf,P28028,751,Sequence query failed or sequence missing,0,0,None found at preliminary cutoff,NA,NA,NA,NA,Pending detailed ligand-instance review,Undetermined; no docking performed
+Fgfr1,P16092,822,Sequence query failed or sequence missing,0,0,None found at preliminary cutoff,NA,NA,NA,NA,Pending detailed ligand-instance review,Undetermined; no docking performed
+Ephb2,P54763,986,Sequence query failed or sequence missing,0,0,None found at preliminary cutoff,NA,NA,NA,NA,Pending detailed ligand-instance review,Undetermined; no docking performed
+Epha4,Q03137,986,Sequence query failed or sequence missing,0,0,None found at preliminary cutoff,NA,NA,NA,NA,Pending detailed ligand-instance review,Undetermined; no docking performed
+Slc8a3,S4R2P9,928,Sequence query failed or sequence missing,0,0,None found at preliminary cutoff,NA,NA,NA,NA,Pending detailed ligand-instance review,Undetermined; no docking performed
+Kcnj11,Q61743,390,Sequence query failed or sequence missing,0,0,None found at preliminary cutoff,NA,NA,NA,NA,Pending detailed ligand-instance review,Undetermined; no docking performed
+Cplx1,P63040,134,Sequence query failed or sequence missing,0,0,None found at preliminary cutoff,NA,NA,NA,NA,Pending detailed ligand-instance review,Undetermined; no docking performed
+Snapin,Q9Z266,136,Sequence query failed or sequence missing,0,0,None found at preliminary cutoff,NA,NA,NA,NA,Pending detailed ligand-instance review,Undetermined; no docking performed
+Kif5a,P33175,1027,Sequence query failed or sequence missing,0,0,None found at preliminary cutoff,NA,NA,NA,NA,Pending detailed ligand-instance review,Undetermined; no docking performed

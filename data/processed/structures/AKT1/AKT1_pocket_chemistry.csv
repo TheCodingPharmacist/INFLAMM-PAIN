@@ -1,0 +1,24 @@
+Residue,Position,Group,One_letter_code
+LEU,156,Nonpolar / hydrophobic,L
+GLY,157,Nonpolar / hydrophobic,G
+LYS,158,Positively charged,K
+GLY,159,Nonpolar / hydrophobic,G
+GLY,162,Nonpolar / hydrophobic,G
+LYS,163,Positively charged,K
+VAL,164,Nonpolar / hydrophobic,V
+ALA,177,Nonpolar / hydrophobic,A
+LYS,179,Positively charged,K
+LEU,181,Nonpolar / hydrophobic,L
+THR,211,Polar uncharged,T
+MET,227,Nonpolar / hydrophobic,M
+GLU,228,Negatively charged,E
+TYR,229,Polar uncharged,Y
+ALA,230,Nonpolar / hydrophobic,A
+GLU,234,Negatively charged,E
+LYS,276,Positively charged,K
+GLU,278,Negatively charged,E
+ASN,279,Polar uncharged,N
+MET,281,Nonpolar / hydrophobic,M
+THR,291,Polar uncharged,T
+ASP,292,Negatively charged,D
+PHE,438,Nonpolar / hydrophobic,F
