@@ -74,17 +74,40 @@ INFLAMM-PAIN/
 ├── README.md
 ├── requirements.txt
 ├── weekly_reports/
+│   ├── WEEK3.md
+│   ├── WEEK4.md
+│   └── WEEK5.md
 ├── notebooks/
+│   ├── 04_PPI_and_STRING_analysis.ipynb
+│   └── 05_molecular_docking.ipynb
+├── scripts/
+│   └── structural_screening_24/
+│       ├── inventory.py
+│       └── search_experimental_structures.py
 ├── data/
 │   └── processed/
 │       ├── expression and sample metadata tables
 │       ├── protein_sequences/
 │       └── structures/
 │           ├── alphafold/
-│           └── pae/
+│           ├── pae/
+│           ├── AKT1/
+│           │   ├── 4GV1.cif
+│           │   ├── receptor preparations and docking files
+│           │   └── binding-pose visualisation
+│           ├── SCN10A/
+│           │   ├── 7WE4.cif
+│           │   └── receptor preparations and redocking files
+│           └── MAPK3 benchmark files
 ├── results/
 │   ├── figures/
-│   └── tables/
+│   ├── tables/
+│   └── structural_screening_24/
+│       ├── experimental_structure_hits.csv
+│       ├── experimental_structure_summary.csv
+│       ├── structure_search_details.json
+│       ├── target_structure_screening.csv
+│       └── experimental_structure_search.log
 └── references/
     ├── Methodology/
     │   ├── provisional_structural_shortlist_8.md
@@ -96,6 +119,8 @@ INFLAMM-PAIN/
     ├── researcher_defence_guide.md
     └── references.bib
 ```
+
+The structure above highlights the principal project files and structural case-study assets. Individual generated intermediates and notebook outputs are not all enumerated.
 
 ## Limitations
 
@@ -115,9 +140,11 @@ The remaining project phase is the **Streamlit application**, which will present
 
 ## Accessing the results
 
-- `notebooks/` contains computational workflows.
+- `notebooks/` contains computational workflows, including PPI/STRING analysis and molecular docking.
+- `scripts/structural_screening_24/` contains utilities for inventorying targets and searching for experimental structures.
 - `weekly_reports/` documents the work completed during each project stage.
 - `results/tables/` contains analysis outputs.
 - `results/figures/` contains generated visualisations.
-- `data/processed/` contains processed datasets and intermediate files.
+- `results/structural_screening_24/` contains the experimental-structure search and screening records.
+- `data/processed/structures/AKT1/` and `SCN10A/` contain the structural case-study inputs, receptor preparations, ligand/docking records and associated visualisation.
 - `references/Methodology/` contains candidate-selection and structural-validation documentation.
