@@ -2,123 +2,122 @@
 
 ## Bioinformatics Analysis of CFA-Induced Inflammatory Pain
 
-### Project Overview
+An exploratory bioinformatics project investigating gene-expression changes, associated molecular pathways and candidate proteins in mouse dorsal root ganglia (DRG) during CFA-induced inflammatory pain.
 
-An exploratory bioinformatics project investigating gene-expression changes and associated molecular pathways in mouse dorsal root ganglia (DRG) during CFA-induced inflammatory pain.
+## Research question
 
-### Research Question
+Which protein-coding genes show altered expression in mouse DRG during CFA-induced inflammatory pain compared with naïve controls, and which encoded proteins merit further molecular investigation?
 
-Which protein-coding genes show altered expression in mouse DRG during CFA-induced inflammatory pain compared with naïve controls?
+## Dataset
 
-### Dataset
-- GEO accession: GSE283287
+- GEO accession: [GSE283287](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE283287)
 - Organism: *Mus musculus*
 - Tissue: Dorsal root ganglia
 - Groups: CFA and naïve
 - Biological replicates: 3 per group
 - Expression measure: FPKM
 
-Dataset: https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE283287
+## Analysis workflow
 
-### Project Workflow
+### 1. Expression analysis
+- Protein-coding gene selection and expression data preparation
+- Group-wise expression comparison and fold-change calculations
+- PCA, sample correlation, MA plot and expression visualisations
+- Descriptive interpretation with the limitations of the small sample size
 
-**Week 1: Dataset Exploration and Expression Analysis**
-- Protein-coding gene selection
-- Expression comparison and fold-change calculations
-- PCA and sample correlation analysis
-- MA plot and expression visualisations
-
-**Week 2: Functional Annotation and Pathway Analysis**
+### 2. Functional annotation and pathway analysis
 - Gene Ontology annotation and enrichment
 - KEGG annotation and pathway enrichment
 - Candidate identification and prioritisation
 
-**Week 3: Protein Characterisation**
-- UniProt protein mapping
-- FASTA sequence retrieval
-- AlphaFold structure retrieval
-- pLDDT and PAE assessment
+### 3. Protein characterisation and interaction analysis
+- UniProt protein mapping and FASTA sequence retrieval
+- AlphaFold structure and confidence assessment
+- STRING protein mapping and protein–protein interaction network construction
+- Network centrality, community and functional enrichment analyses
 
-**Week 4: Protein Interaction Analysis**
-- STRING protein mapping
-- PPI network construction
-- Network centrality and community analysis
-- Functional enrichment analysis
+### 4. Structural assessment and docking
+An eight-protein shortlist was developed for focused biological and structural follow-up:
 
-### Tools
-Python, Pandas, NumPy, Matplotlib, Jupyter Notebook, Ensembl BioMart, g:Profiler, UniProt, AlphaFold, STRING and NetworkX.
+1. **SCN10A (NaV1.8)**
+2. **FGF13**
+3. **AKT1**
+4. **GRIN1**
+5. **TGFB1**
+6. **NTRK2**
+7. **MTOR**
+8. **SLC8A3**
 
-### Repository Structure
+The shortlist was not a commitment to dock all eight proteins. It provided a biologically motivated candidate pool from which a smaller number of structurally interpretable case studies could be selected.
+
+## Why eight candidates, but only two structural case studies?
+
+The eight candidates were retained for broader biological prioritisation because they represent different pain-relevant processes, including sensory-neuron excitability, inflammatory signalling, neurotrophin signalling, glutamatergic signalling and calcium handling.
+
+Detailed structural work was deliberately limited to **AKT1 and SCN10A**. Applying docking to all eight would not automatically produce eight meaningful or equally defensible structural analyses: targets differ in structural coverage, ligandability, binding-site definition, membrane context and availability of suitable experimental complexes. A focused pair allowed deeper sequence, pocket and ligand assessment, more careful validation, and transparent reporting of methodological limitations.
+
+The two structural case studies also produced different validation outcomes:
+
+- **AKT1–capivasertib (human PDB: 4GV1):** successful crystallographic pose recovery, with symmetry-corrected heavy-atom RMSD of **0.440 Å**.
+- **SCN10A–A-803467 (human PDB: 7WE4):** unsuccessful crystallographic pose recovery, with symmetry-corrected heavy-atom RMSD of **15.744 Å**. The experimental ligand coordinates were independently verified against the original PDB extraction (0.000 Å PDB–SDF RMSD).
+
+The SCN10A result is reported as a failed redocking validation, not concealed or treated as evidence against SCN10A's biological relevance. The other six shortlisted candidates remain part of the transcriptomic, pathway, PPI and literature-based prioritisation; they were not discarded. MAPK3 was used earlier as a structural benchmark and is not counted among these eight.
+
+## Tools and resources
+
+Python, Pandas, NumPy, Matplotlib, JupyterLab, Biopython, RDKit, Meeko, AutoDock Vina, Ensembl BioMart, g:Profiler, UniProt, AlphaFold, STRING and NetworkX.
+
+## Repository structure
 
 ```text
 INFLAMM-PAIN/
 ├── README.md
 ├── requirements.txt
 ├── weekly_reports/
-│   ├── WEEK1.md
-│   ├── WEEK2.md
-│   ├── WEEK3.md
-│   └── WEEK4.md
 ├── notebooks/
-│   ├── 00_master_analysis.ipynb
-│   ├── 01_data_exploration.ipynb
-│   ├── 02_functional_annotation.ipynb
-│   ├── 03_protein_characterisation.ipynb
-│   └── 04_PPI_and_STRING_analysis.ipynb
 ├── data/
 │   └── processed/
 │       ├── expression and sample metadata tables
 │       ├── protein_sequences/
-│       │   └── shortlisted_mouse_proteins.fasta
 │       └── structures/
-│           ├── alphafold/    # Predicted protein structures (.cif)
-│           └── pae/          # Predicted aligned error data (.json)
+│           ├── alphafold/
+│           └── pae/
 ├── results/
 │   ├── figures/
-│   │   ├── alphafold_confidence/
-│   │   └── expression, PCA, and PPI visualisations
 │   └── tables/
-│       ├── previews/
-│       ├── expression analysis outputs
-│       ├── protein mapping and structural assessments
-│       └── STRING interaction and network analysis outputs
-├── references/
-│   ├── Methodology/
-│   │   ├── candidate_prioritisation.md
-│   │   ├── final_candidate_justification.md
-│   │   ├── final_research_audit.md
-│   │   ├── literature_search_log.md
-│   │   └── mechanistic_literature_synthesis.md
-│   ├── databases/
-│   │   ├── INFLAMM-PAIN_literature_database.csv
-│   │   └── candidate_evidence_matrix.csv
-│   ├── candidate_literature_review.md
-│   ├── essential_reading_guide.md
-│   ├── researcher_defence_guide.md
-│   ├── references.bib
-│   └── README.md
-├── dashboard/
-├── src/
-└── tests/
+└── references/
+    ├── Methodology/
+    │   ├── provisional_structural_shortlist_8.md
+    │   ├── AKT1_capivasertib_redocking_validation.md
+    │   └── SCN10A_A803467_redocking_validation.md
+    ├── databases/
+    ├── candidate_literature_review.md
+    ├── essential_reading_guide.md
+    ├── researcher_defence_guide.md
+    └── references.bib
 ```
 
-### Limitations
-- Three biological replicates per group.
-- Exploratory expression analysis, not validated differential-expression analysis.
+## Limitations
+
+- Three biological replicates per group limit statistical power.
+- The expression comparisons are exploratory and should not be presented as independently validated differential-expression results.
 - Functional enrichment does not establish pathway activation or causality.
 - STRING associations are not necessarily direct physical interactions.
 - AlphaFold structures are computational predictions.
+- Docking scores are not experimental binding affinities; redocking validation is specific to the structure–ligand system and protocol tested.
+- The structural case studies use human experimental structures as templates for a mouse-focused biological project. Sequence conservation does not by itself establish full structural or pharmacological equivalence.
 
-### Project Status
+## Project status
 
-Weeks 1–4 completed.
+**Core bioinformatics, candidate-prioritisation and structural-assessment work is complete.** The eight-candidate biological shortlist and the two focused structural case studies have been documented, including both successful and unsuccessful redocking validation outcomes.
 
-Next stage: Target-specific structural evaluation and exploratory molecular docking using AutoDock Vina.
+The remaining project phase is the **Streamlit application**, which will present the completed analyses through an accessible, reproducible interface. It is a presentation and exploration layer over the completed scientific work, not a substitute for the underlying analysis.
 
-### Accessing the Results
+## Accessing the results
 
-- `notebooks/` contains the computational workflows.
-- `weekly_reports/` contains documentation of the work completed each week.
-- `results/tables/` contains CSV outputs organised week-wise.
-- `results/figures/` contains generated visualisations organised week-wise.
+- `notebooks/` contains computational workflows.
+- `weekly_reports/` documents the work completed during each project stage.
+- `results/tables/` contains analysis outputs.
+- `results/figures/` contains generated visualisations.
 - `data/processed/` contains processed datasets and intermediate files.
+- `references/Methodology/` contains candidate-selection and structural-validation documentation.
