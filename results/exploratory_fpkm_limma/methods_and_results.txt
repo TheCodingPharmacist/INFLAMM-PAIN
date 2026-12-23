@@ -1,0 +1,10 @@
+Stage 3B: exploratory analysis of author-provided GSE283287 FPKM values.
+Input: data/raw/GSE283287_CFA-FPKM.csv.csv.gz; sample IDs and treatment titles verified against GEO family metadata.
+Only exact trans_type == protein_coding rows were used; duplicate gene IDs, missing/non-finite values and negative values were checked.
+Filter: FPKM >= 1 in at least 3 of 6 samples. Transform: log2(FPKM + 0.5). Model: limma linear model, CFA - Naive; eBayes(trend=TRUE, robust=TRUE); BH correction.
+Standard errors are derived from the moderated residual variance and contrast standard error (sqrt(s2.post) * stdev.unscaled).
+Protein-coding genes: 8542; retained after filter: 2478; FDR < 0.05: 15 (higher CFA: 3; lower CFA: 12).
+This is exploratory analysis of author-provided FPKM, not count-based DESeq2/edgeR and not a reproduction or independent validation of the authors' statistical model.
+FPKM does not retain raw count sampling information. Three biological replicates per group limit statistical power. Bulk DRG and supplied processing/provenance further constrain interpretation.
+No samples were removed. PCA, correlations and QC metrics should be reviewed for unusual samples, including CFA_3 and Naive_3; visual separation alone is not a basis for exclusion.
+The Salmon transcriptome-only index is unrelated to this FPKM analysis and lacks decoy sequences; this exploratory analysis does not use it.

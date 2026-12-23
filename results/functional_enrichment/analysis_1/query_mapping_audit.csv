@@ -1,0 +1,9 @@
+policy,direction,database,significant_query_genes,mapped_query_genes,unmapped_query_gene_ids
+exact,higher_cfa,GO_any_domain,3,2,ENSMUSG00000093485
+exact,higher_cfa,KEGG,3,1,ENSMUSG00000059991;ENSMUSG00000093485
+exact,lower_cfa,GO_any_domain,12,12,
+exact,lower_cfa,KEGG,12,8,ENSMUSG00000024197;ENSMUSG00000042116;ENSMUSG00000046711;ENSMUSG00000050335
+broader,higher_cfa,GO_any_domain,8,7,ENSMUSG00000093485
+broader,higher_cfa,KEGG,8,5,ENSMUSG00000006010;ENSMUSG00000026452;ENSMUSG00000093485
+broader,lower_cfa,GO_any_domain,14,14,
+broader,lower_cfa,KEGG,14,10,ENSMUSG00000016664;ENSMUSG00000041842;ENSMUSG00000042116;ENSMUSG00000046711

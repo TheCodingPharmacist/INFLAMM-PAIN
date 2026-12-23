@@ -1,0 +1,7 @@
+# Optional Python dependencies imported by the historical docking notebook.
+# Versions are not pinned because a complete verified environment lock is absent.
+rdkit
+meeko
+vina
+prody
+plip

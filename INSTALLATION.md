@@ -1,0 +1,78 @@
+# Installation and execution guide
+
+## Scope and limits
+
+This guide describes the software visible in the repository and its saved records. Python dependencies are unpinned, and the notebooks include historical cells that may still fail for reasons unrelated to paths. Required input data are not all tracked; see [`data/README.md`](data/README.md). No clean-clone, end-to-end run has been performed. The instructions below do not imply that the entire research workflow is fully reproducible.
+
+## Python environment
+
+The base notebook, analysis-script, validation, and Streamlit imports are listed in `requirements.txt`. It includes `streamlit`, which is imported by `app.py`. No package versions are pinned because a complete verified Python lock file is not available.
+
+From the repository root, create and activate an isolated environment:
+
+```sh
+python3 -m venv .venv
+source .venv/bin/activate
+python -m pip install --upgrade pip
+python -m pip install -r requirements.txt
+```
+
+The Python version is not pinned by the repository. A saved docking-notebook environment log refers to a local Python 3.11 install; that is historical evidence, not a tested supported-version declaration.
+
+## R environment for Stage 3B
+
+Both R scripts use the Bioconductor `limma` package. The current audit machine reported R 4.6.2 and limma 4.0.1; these are observed local versions, not a repository lock or cross-platform verification. Install limma in an R installation with BiocManager:
+
+```r
+install.packages("BiocManager")
+BiocManager::install("limma")
+```
+
+For reproducibility records, save `R.version.string` and `packageVersion("limma")` alongside future runs.
+
+## Molecular docking dependencies
+
+The historical docking notebook directly imports Biopython, RDKit, Meeko, Vina, ProDy, PLIP, and PyMOL. `requirements-docking.txt` lists the Python packages that can be installed as optional Python dependencies; versions are not pinned. PyMOL also needs a working external distribution/binary for the notebook's embedded visualization use.
+
+In a separate environment, the listed optional Python packages can be requested with `python -m pip install -r requirements-docking.txt`; compiled/platform-specific failures may require the package maintainers' supported installation channel. PyMOL should be installed separately by a supported distribution because it is not in that requirements file.
+
+Verified version evidence in project records is limited: Meeko 0.8.0 is recorded in the AKT1 validation note, AutoDock Vina 1.2.7 in the SCN10A validation note, and PLIP 3.0.1 in a saved notebook installation log. Other versions and the exact environment combination are not established. The docking notebook also contains historical `%conda`/`%pip` install cells; these mutate the active notebook environment if run. Prefer a separate environment and review those cells before executing them. Do not infer docking reproducibility from the result files alone.
+
+## Launching notebooks
+
+Start Jupyter Lab from the repository root so the first code cell can find the `.git` marker and `README.md`:
+
+```sh
+cd /path/to/INFLAMM-PAIN
+source .venv/bin/activate
+jupyter lab
+```
+
+Every top-level notebook now begins with a small root-discovery cell. It searches the kernel working directory and its parents, errors clearly if it cannot find the repository, and changes the kernel working directory to the repository root. Notebook-relative input/output paths then resolve under the checkout. Run cells in order from the bootstrap cell. Existing saved outputs have been preserved and can contain historical absolute paths. Several notebooks also have old errors or exploratory cells; clean sequential execution has not been demonstrated.
+
+## Running scripts
+
+The scripts locate the repository from their own file location, so their input/output resolution does not depend on the current directory. The shell must still be given a valid script path. Set `REPO` to the location of the clone; required inputs must already exist at the documented paths.
+
+```sh
+REPO=/path/to/INFLAMM-PAIN
+Rscript "$REPO/scripts/exploratory_fpkm_limma.R" --output-dir results/exploratory_fpkm_limma_rerun
+Rscript "$REPO/scripts/exploratory_fpkm_biotype_sensitivity.R" --output-dir results/exploratory_fpkm_limma_biotype_sensitivity_rerun
+python "$REPO/scripts/prioritise_candidates.py" --output-dir results/candidate_prioritisation/revision_2
+python "$REPO/scripts/run_functional_enrichment.py" --output-dir results/functional_enrichment/analysis_2
+python "$REPO/scripts/validate_functional_enrichment.py"
+```
+
+Output paths given to the scripts are repository-relative even when the shell is elsewhere. The R output directories and Stage 4/5 default output directories already contain results; all analysis scripts refuse existing/non-empty destinations. Choose fresh in-repository output directories as shown to avoid replacing existing outputs. The validator checks the Stage 5 `analysis_1` output directory and creates its mapping audit only if that file is absent.
+
+Start the text-only dashboard with:
+
+```sh
+streamlit run app.py
+```
+
+## Inputs and outputs
+
+See [`data/README.md`](data/README.md) for exact Stage 3B–5 input names, GEO/GProfiler provenance, local-only assets, and outputs. In brief, a clean clone must obtain the GEO CFA FPKM file separately and regenerate or separately obtain the ignored GO annotation CSV. No raw FASTQ download is required for Stages 3B–5. Salmon and docking reference assets are separate, larger workflows with incomplete setup provenance.
+
+Stage 3B outputs are under `results/exploratory_fpkm_limma/` and `results/exploratory_fpkm_limma_biotype_sensitivity/`; Stage 4 revision 1 outputs are under `results/candidate_prioritisation/revision_1/`; Stage 5 outputs are under `results/functional_enrichment/analysis_1/`. These files are present locally but untracked at the time this guide was written. Local presence is distinct from GitHub availability. Review `references/Methodology/github_publication_manifest.md` before deciding what should be published.

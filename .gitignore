@@ -10,13 +10,38 @@ __pycache__/
 *.py[cod]
 .venv/
 venv/
+.conda/
+
+# R local state
+.Rhistory
+.RData
+.Renviron
 
 # macOS
 .DS_Store
 
 # Local configuration
 .env
+.env.*
+!.env.example
 .vscode/
+
+# Credentials and machine-local key material
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Large local reference/index assets and generated Salmon quantifications
+/data/reference/GRCm39.primary_assembly.genome.fa.gz
+/data/reference/gencode.vM35.transcripts.fa
+/data/reference/gencode.vM35.transcripts.fa.gz
+/data/reference/salmon_gencode_M35_index/
+/results/salmon/
+
+# Downloaded sequencing inputs are not tracked; retain their manifest/checksums instead
+/data/raw/fastq/
+/data/raw/sra/
 
 # Duplicate outputs created during notebook exploration
 notebooks/data/

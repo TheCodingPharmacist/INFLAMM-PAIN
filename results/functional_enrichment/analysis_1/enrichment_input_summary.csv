@@ -1,0 +1,5 @@
+policy,direction,tested_genes,query_genes,GO_BP_annotated_background,GO_BP_annotated_query,GO_CC_annotated_background,GO_CC_annotated_query,GO_MF_annotated_background,GO_MF_annotated_query,GO_terms_tested,GO_terms_FDR05,KEGG_annotated_background,KEGG_annotated_query,KEGG_pathways_tested,KEGG_pathways_FDR05
+exact,higher_cfa,2478,3,2334,2,2393,2,2334,2,7309,0,914,1,313,0
+exact,lower_cfa,2478,12,2334,12,2393,12,2334,12,7309,0,914,8,313,0
+broader,higher_cfa,11745,8,11218,7,11437,7,11211,7,14088,0,4745,5,320,0
+broader,lower_cfa,11745,14,11218,14,11437,14,11211,14,14088,0,4745,10,320,0

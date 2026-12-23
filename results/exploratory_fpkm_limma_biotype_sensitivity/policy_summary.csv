@@ -1,0 +1,3 @@
+"policy","genes_before_filter","genes_after_filter","FDR_below_0.05","higher_CFA","lower_CFA"
+"contains_protein_coding",21807,11745,22,8,14
+"exact_protein_coding",8542,2478,15,3,12

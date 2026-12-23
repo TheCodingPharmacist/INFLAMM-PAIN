@@ -5,3 +5,10 @@ matplotlib
 scikit-learn
 jupyterlab
 ipykernel
+requests
+scipy
+seaborn
+networkx
+biopython
+statsmodels
+streamlit
