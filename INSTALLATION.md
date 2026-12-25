@@ -6,7 +6,7 @@ This guide describes the software visible in the repository and its saved record
 
 ## Python environment
 
-The base notebook, analysis-script, validation, and Streamlit imports are listed in `requirements.txt`. It includes `streamlit`, which is imported by `app.py`. No package versions are pinned because a complete verified Python lock file is not available.
+The base notebook, analysis-script, validation, and historical application imports are listed in `requirements.txt`. It includes `streamlit` because the preserved `app.py` prototype imports it. Streamlit development is discontinued; the prototype is not an active project deliverable and these instructions do not recommend or claim a dashboard run. No package versions are pinned because a complete verified Python lock file is not available.
 
 From the repository root, create and activate an isolated environment:
 
@@ -56,23 +56,18 @@ The scripts locate the repository from their own file location, so their input/o
 
 ```sh
 REPO=/path/to/INFLAMM-PAIN
-Rscript "$REPO/scripts/exploratory_fpkm_limma.R" --output-dir results/exploratory_fpkm_limma_rerun
-Rscript "$REPO/scripts/exploratory_fpkm_biotype_sensitivity.R" --output-dir results/exploratory_fpkm_limma_biotype_sensitivity_rerun
-python "$REPO/scripts/prioritise_candidates.py" --output-dir results/candidate_prioritisation/revision_2
-python "$REPO/scripts/run_functional_enrichment.py" --output-dir results/functional_enrichment/analysis_2
+Rscript "$REPO/scripts/exploratory_fpkm_limma_gene_biotype.R" \
+  --annotation-gtf /path/to/gencode.vM35.primary_assembly.annotation.gtf.gz \
+  --output-dir results/differential_expression_gene_biotype_v4_rerun
 python "$REPO/scripts/validate_functional_enrichment.py"
 ```
 
-Output paths given to the scripts are repository-relative even when the shell is elsewhere. The R output directories and Stage 4/5 default output directories already contain results; all analysis scripts refuse existing/non-empty destinations. Choose fresh in-repository output directories as shown to avoid replacing existing outputs. The validator checks the Stage 5 `analysis_1` output directory and creates its mapping audit only if that file is absent.
+Output paths given to the scripts are repository-relative even when the shell is elsewhere. The v4 R script requires the separately obtained GENCODE M35 GTF described in `data/README.md` and refuses an existing/non-empty destination; its example uses a fresh directory. The validator checks the saved historical Stage 5 `analysis_1` outputs and creates a mapping audit only if that file is absent. Stage 4 revision 1 and Stage 5 analysis 1 remain historical and predate v4; revision 2 and analysis 2 were not produced as part of project closure.
 
-Start the text-only dashboard with:
-
-```sh
-streamlit run app.py
-```
+`app.py` is retained as a historical Streamlit prototype. Dashboard development is discontinued and no dashboard execution was part of project closure.
 
 ## Inputs and outputs
 
 See [`data/README.md`](data/README.md) for exact Stage 3B–5 input names, GEO/GProfiler provenance, local-only assets, and outputs. In brief, a clean clone must obtain the GEO CFA FPKM file separately and regenerate or separately obtain the ignored GO annotation CSV. No raw FASTQ download is required for Stages 3B–5. Salmon and docking reference assets are separate, larger workflows with incomplete setup provenance.
 
-Stage 3B outputs are under `results/exploratory_fpkm_limma/` and `results/exploratory_fpkm_limma_biotype_sensitivity/`; Stage 4 revision 1 outputs are under `results/candidate_prioritisation/revision_1/`; Stage 5 outputs are under `results/functional_enrichment/analysis_1/`. These files are present locally but untracked at the time this guide was written. Local presence is distinct from GitHub availability. Review `references/Methodology/github_publication_manifest.md` before deciding what should be published.
+The authoritative exploratory Stage 3B v4 script and result tables are under `scripts/exploratory_fpkm_limma_gene_biotype.R` and `results/differential_expression_gene_biotype_v4/`. Its GENCODE M35 GTF input must be obtained separately; see `data/README.md` for the official source, release and recorded SHA-256, then pass its path with `--annotation-gtf`. Stage 4 revision 1 and Stage 5 analysis 1 are tracked historical outputs under `results/candidate_prioritisation/revision_1/` and `results/functional_enrichment/analysis_1/`; they predate v4 and are not downstream of it. Local inputs still prevent clean-clone end-to-end execution.

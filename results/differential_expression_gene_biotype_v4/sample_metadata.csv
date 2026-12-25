@@ -1,0 +1,7 @@
+"sample_id","sample","GEO_title","condition","expression_column"
+"GSM8659436","CFA_1","CFA-rep 1","CFA","FPKM.CFA_1"
+"GSM8659437","CFA_2","CFA-rep 2","CFA","FPKM.CFA_2"
+"GSM8659438","CFA_3","CFA-rep 3","CFA","FPKM.CFA_3"
+"GSM8659433","Naive_1","Naïve-rep 1","Naive","FPKM.Naive_1"
+"GSM8659434","Naive_2","Naïve-rep 2","Naive","FPKM.Naive_2"
+"GSM8659435","Naive_3","Naïve-rep 3","Naive","FPKM.Naive_3"

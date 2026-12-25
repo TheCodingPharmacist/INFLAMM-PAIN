@@ -1,0 +1,22 @@
+Software validation report (not biological validation)
+Source gene rows: 55401
+Unique source gene IDs: 55401
+Mapping rows / unique IDs: 55401 / 55401
+Mapped / unmapped IDs: 52135 / 3266
+GTF gene features: 57186
+M35 protein-coding source IDs: 21582
+Exact / broad overlap with M35 protein-coding: 8231 / 21421
+Retained after FPKM >= 1 in >= 3 of 6: 11749
+Tested unique IDs: 11749
+FDR < 0.05: 22
+Higher CFA / lower CFA: 8 / 14
+Non-finite p-values / contrasts: 0 / 0
+Duplicated result IDs: 0
+BH adjusted values match p.adjust: TRUE
+Contrast: CFA minus Naive
+Expression transform: log2(FPKM + 0.5)
+Sample assignment: CFA_1=CFA; CFA_2=CFA; CFA_3=CFA; Naive_1=Naive; Naive_2=Naive; Naive_3=Naive
+Annotation GTF SHA-256: e5a4f76880c646b39ee37bcdff7be5a8eb00ecbf8c5901954a7d54fa42e0b6fe
+Unmapped IDs retained as unclassified: 3266
+Symbol disagreements retained by ID: 2575
+All automated software checks passed. This does not validate the biological conclusions or author-provided FPKM values.

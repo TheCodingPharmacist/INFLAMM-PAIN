@@ -1,0 +1,18 @@
+Exploratory gene-level protein-coding analysis of author-provided GSE283287 FPKM values.
+Input: data/raw/GSE283287_CFA-FPKM.csv.csv.gz
+Annotation source: INFLAMM-PAIN_gencode.vM35.primary_assembly.annotation.gtf.gz
+Reference: GENCODE mouse M35, primary assembly, GRCm39 / Ensembl 112; gene feature gene_type; selected with gene_type == protein_coding.
+M35 was selected to match the project's fixed GENCODE M35/GRCm39 reference, not as a reconstruction of the original GEO annotation release.
+Annotation retrieval date: 2026-12-23
+Annotation SHA-256: e5a4f76880c646b39ee37bcdff7be5a8eb00ecbf8c5901954a7d54fa42e0b6fe
+Mapping was by Ensembl gene ID only. Unmapped IDs remain unclassified; symbol mismatches were retained and reported.
+Samples: three CFA and three Naive biological replicates, all retained. Filter: FPKM >= 1 in at least 3 of 6 samples. Transformation: log2(FPKM + 0.5).
+Model: limma linear model with CFA minus Naive contrast; eBayes(trend=TRUE, robust=TRUE); BH adjustment over the complete tested set. Significance remains FDR < 0.05.
+abs_effect_ge_0.5 is an informational flag and does not change statistical significance.
+Genes before filtering: 21582; after filtering: 11749; FDR < 0.05: 22 (higher CFA 8; lower CFA 14).
+PC1 explains 26.54%; PC1 score ranges overlap between conditions; PC1 does not cleanly separate CFA and Naive.
+Mean within-CFA correlation: 0.9828; within-Naive: 0.9843; between-group: 0.9823.
+Absolute contrast median 0.0712; IQR 0.0315 to 0.1402; genes with |contrast| >= 0.5: 268/11749.
+This is exploratory FPKM analysis, not count-based DESeq2/edgeR and not an independent reproduction of the authors' model. FPKM does not preserve raw count sampling information; three replicates per group limit power. No sample was excluded based on PCA.
+Existing exact and contains transcript-label results are preserved as sensitivity analyses. The new tested universe changes BH correction, so previous significance is not assumed to persist.
+Fabp7 and Nppb retain provisional status. No candidate tiers were regenerated. The original 25-candidate shortlist is reported as historical only; literature grades were not revalidated here.

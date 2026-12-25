@@ -1,0 +1,4 @@
+"policy","genes_before_filter","genes_after_filter","significant_FDR_lt_0.05","higher_CFA","lower_CFA"
+"M35 gene-level protein_coding",21582,11749,22,8,14
+"exact transcript-label protein_coding",8542,2478,15,3,12
+"contains transcript-label protein_coding",21807,11745,22,8,14

@@ -1,0 +1,3 @@
+"comparison","earlier_significant","new_significant","overlap","earlier_only","new_only","shared_direction_agreement","shared_direction_total"
+"M35 vs exact policy",15,22,8,7,14,8,8
+"M35 vs contains policy",22,22,22,0,0,22,22

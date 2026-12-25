@@ -1,6 +1,6 @@
 # Data and generated input requirements
 
-This file describes inputs required by the current Stage 3B, Stage 4 revision 1, and Stage 5 scripts. The repository's `.gitignore` intentionally keeps large raw sequencing data and reference/index assets out of ordinary Git tracking. A clean clone therefore needs separately obtained or regenerated inputs before these workflows can run. No files were downloaded or duplicated for this documentation.
+This file describes inputs required by the authoritative Stage 3B v4 exploratory analysis and by the historical Stage 4 revision 1 and Stage 5 analysis 1 workflows. Stage 4 revision 1 and Stage 5 analysis 1 predate v4 and have not been regenerated from it. The repository's `.gitignore` keeps raw sequencing data and reference/index assets out of ordinary Git tracking. A clean clone therefore needs separately obtained or regenerated inputs before these workflows can run.
 
 ## Stage 3B: exploratory FPKM limma analysis
 
@@ -9,9 +9,9 @@ This file describes inputs required by the current Stage 3B, Stage 4 revision 1,
 | `data/raw/GSE283287_CFA-FPKM.csv.csv.gz` | GEO accession GSE283287; CFA and naïve sample-level FPKM values used by both R scripts. | Present locally at audit time, ignored by Git; must be obtained separately from the GEO series supplementary files. | The exact filename is used in the scripts. GEO series page: <https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE283287>. A direct supplementary-file URL and checksum are not recorded in this repository. |
 | `data/raw/GSE283287_family.soft.gz` | GEO family metadata useful for sample/source verification. | Present locally, ignored by Git. | The two Stage 3B R scripts do not read it; it is provenance/metadata support. Direct file URL/checksum are not recorded. |
 
-Stage 3B outputs are written to `results/exploratory_fpkm_limma/` and `results/exploratory_fpkm_limma_biotype_sensitivity/`. The two R scripts require `limma`. They now refuse to write outside the repository or overwrite a non-empty destination; use `--output-dir` for a new in-repository output directory.
+The earlier Stage 3B outputs are under `results/exploratory_fpkm_limma/` and `results/exploratory_fpkm_limma_biotype_sensitivity/`. The authoritative v4 outputs are under `results/differential_expression_gene_biotype_v4/`, produced by `scripts/exploratory_fpkm_limma_gene_biotype.R`. All three R scripts require `limma`; the v4 script additionally requires the GENCODE M35 primary-assembly GTF below and accepts its path through `--annotation-gtf`. The script refuses to overwrite a non-empty output directory.
 
-The CFA file was 5,891,877 bytes locally at audit time; file sizes may differ if GEO replaces a supplementary artifact. Its direct download URL and checksum are not recorded. The three other local GEO expression files (`GSE283287_LLC-FPKM.csv.csv.gz`, `GSE283287_PTX-FPKM.csv.csv.gz`, and `GSE283287_SNL-FPKM.csv.csv.gz`) are not inputs to the current Stage 3B analysis. The family metadata file was 3,676 bytes locally and is supplementary provenance, not an R-script dependency. These files are ignored and not part of the public Git tree.
+Stage 3B v4 also requires the GENCODE mouse M35 primary-assembly GTF. Official source: `https://ftp.ebi.ac.uk/pub/databases/gencode/Gencode_mouse/release_M35/gencode.vM35.primary_assembly.annotation.gtf.gz`; release M35 is GRCm39 / Ensembl 112. Recorded SHA-256: `e5a4f76880c646b39ee37bcdff7be5a8eb00ecbf8c5901954a7d54fa42e0b6fe`. The GTF is not included in this repository; obtain it separately from the official release and verify the checksum before running v4. Its redistribution terms have not been independently assessed here. The CFA file was 5,891,877 bytes locally at audit time; its direct GEO download URL and checksum were not recorded. Other GEO expression files and family metadata are not inputs to the v4 script.
 
 ## Stage 4: candidate prioritisation revision 1
 
@@ -22,7 +22,7 @@ Required repository-relative inputs:
 - `data/raw/GSE283287_CFA-FPKM.csv.csv.gz` — the original source gene IDs, symbols, biotypes, replicate expression values, and source annotations.
 - `results/tables/working_shortlist_25.csv` — legacy shortlist membership, retained only for historical comparison in the Stage 4 evidence matrix.
 
-The first two results and the Stage 4 script/results are present locally but currently untracked. `working_shortlist_25.csv` is tracked. No independent database download is performed by `scripts/prioritise_candidates.py`; evidence labels and sources are embedded in that script and reported in the Stage 4 outputs. Output goes to `results/candidate_prioritisation/revision_1/` by default; the script refuses existing output destinations and external paths.
+The two Stage 3B sensitivity result tables, `scripts/prioritise_candidates.py`, the Stage 4 revision 1 deliverables, and `results/tables/working_shortlist_25.csv` are tracked. The root-level candidate tables and report are older local outputs and are excluded from this publication. No independent database download is performed by the Stage 4 script; evidence labels and sources are embedded in the script and reported in revision 1. Revision 1 remains historical because it has not been reassessed against v4.
 
 ## Stage 5: GO and KEGG over-representation analysis
 
@@ -36,7 +36,7 @@ Required inputs:
 
 The local GO CSV was 28,342,560 bytes at audit time. It is a generated annotation result, not a raw project measurement. Its exact license/redistribution terms were not captured in the project records; verify the applicable g:Profiler/annotation-source terms and attribution before redistributing it. This file is not currently tracked.
 
-Stage 5 writes to `results/functional_enrichment/analysis_1/`. The analysis scripts and outputs exist locally but are untracked. Existing analysis outputs are not a substitute for the required input annotation files when rerunning the analysis.
+Stage 5 analysis 1 writes to `results/functional_enrichment/analysis_1/`; its scripts and deliverables are tracked. Analysis 1 remains historical because its queries and tested-gene backgrounds come from pre-v4 sensitivity tables. Existing output tables do not replace the required local GO annotation input when rerunning the analysis.
 
 ## Optional Salmon/reference assets (not required by Stages 3B–5)
 
@@ -54,6 +54,6 @@ At audit time, the GRCm39 genome FASTA was 806,418,890 bytes, the uncompressed G
 
 ## Publication and availability distinction
 
-“Present locally” means the file exists in this working tree. It does not mean it is tracked by Git or present on GitHub. The GEO FPKM matrices, GO annotation CSV, GENCODE/genome references, Salmon index/results, and partial FASTQ are not tracked. Stage 3B–5 scripts and their output directories are locally present but untracked. The legacy `results/tables/working_shortlist_25.csv` and core existing structures are tracked; see the publication manifest for per-file recommendations and current Git status.
+“Present locally” means the file exists in this working tree. The GEO FPKM matrix, GO annotation CSV, GENCODE/genome references, Salmon index/results, and incomplete FASTQ are not included in the public Git tree. Stage 3B v4 scripts/results and the gene-level mapping audit are included in this publication; Stage 4 revision 1 and Stage 5 analysis 1 remain tracked historical outputs. Superseded v1–v3 result directories, root-level Stage 4 candidates, internal publication/QC paperwork, and the supplementary FASTQ manifest remain local and are excluded. The legacy `working_shortlist_25.csv` and structural assets remain historical records.
 
 The repository does not record a license statement for every dataset or generated annotation/structure asset. Follow source attribution and redistribution conditions for GEO, GENCODE, RCSB/PDB, AlphaFold, and annotation services before publication. No additional rights are inferred here.
