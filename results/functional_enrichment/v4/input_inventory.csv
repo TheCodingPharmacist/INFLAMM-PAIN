@@ -1,0 +1,5 @@
+input_file,unique_genes,version,role
+results/differential_expression_gene_biotype_v4/limma_gene_level_protein_coding_all_filtered.csv,11749,Stage 3B v4 saved result,authoritative tested background
+results/differential_expression_gene_biotype_v4/limma_gene_level_protein_coding_significant_fdr_0.05.csv,22,Stage 3B v4 saved result,significant query and direction
+notebooks/data/processed/go_complete_annotations.csv,21059,g:Profiler-derived local table; notebook record e114_eg62_p19_9dc92ac8; retrieval date/evidence settings unavailable,GO associations; duplicate gene-term-domain rows deduplicated
+data/raw/GSE283287_CFA-FPKM.csv.csv.gz [KEGG column],8308,author-provided GEO supplementary table; KEGG release not recorded,KEGG gene-pathway associations; unprefixed source IDs displayed as mmu-prefixed

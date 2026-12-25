@@ -1,0 +1,321 @@
+ontology,term_id,term_name,overlap_count,query_size,background_size,term_size_in_background,gene_ratio,background_ratio,overlap_genes,p_value,adjusted_p_value
+KEGG_mmu,mmu00534,Glycosaminoglycan biosynthesis - heparan sulfate / heparin,1,5,4743,20,0.2,0.00421674045962471,ENSMUSG00000045216,0.02091538843871475,1.0
+KEGG_mmu,mmu05165,Human papillomavirus infection,2,5,4743,229,0.4,0.04828167826270293,ENSMUSG00000021277;ENSMUSG00000052572,0.02106977991778061,1.0
+KEGG_mmu,mmu05168,Herpes simplex virus 1 infection,2,5,4743,267,0.4,0.056293485135989876,ENSMUSG00000021277;ENSMUSG00000062861,0.02819273485052346,1.0
+KEGG_mmu,mmu04622,RIG-I-like receptor signaling pathway,1,5,4743,42,0.2,0.008855154965211892,ENSMUSG00000021277,0.04351657876520123,1.0
+KEGG_mmu,mmu04657,IL-17 signaling pathway,1,5,4743,47,0.2,0.00990934008011807,ENSMUSG00000021277,0.04859452177480229,1.0
+KEGG_mmu,mmu04620,Toll-like receptor signaling pathway,1,5,4743,55,0.2,0.011596036263967952,ENSMUSG00000021277,0.056674352361120735,1.0
+KEGG_mmu,mmu04064,NF-kappa B signaling pathway,1,5,4743,57,0.2,0.012017710309930424,ENSMUSG00000021277,0.05868570713706352,1.0
+KEGG_mmu,mmu04668,TNF signaling pathway,1,5,4743,68,0.2,0.014336917562724014,ENSMUSG00000021277,0.06968692298134253,1.0
+KEGG_mmu,mmu05222,Small cell lung cancer,1,5,4743,69,0.2,0.01454775458570525,ENSMUSG00000021277,0.07068191023008522,1.0
+KEGG_mmu,mmu04270,Vascular smooth muscle contraction,1,5,4743,79,0.2,0.016656124815517606,ENSMUSG00000029019,0.08058503988553309,1.0
+KEGG_mmu,mmu05162,Measles,1,5,4743,85,0.2,0.017921146953405017,ENSMUSG00000021277,0.0864862722646046,1.0
+KEGG_mmu,mmu04390,Hippo signaling pathway,1,5,4743,101,0.2,0.021294539321104786,ENSMUSG00000052572,0.10207487887129914,1.0
+KEGG_mmu,mmu04621,NOD-like receptor signaling pathway,1,5,4743,103,0.2,0.021716213367067257,ENSMUSG00000021277,0.10400839495886,1.0
+KEGG_mmu,mmu05160,Hepatitis C,1,5,4743,106,0.2,0.022348724436010964,ENSMUSG00000021277,0.10690242253966327,1.0
+KEGG_mmu,mmu04022,cGMP-PKG signaling pathway,1,5,4743,110,0.2,0.023192072527935904,ENSMUSG00000029019,0.11074948836764709,1.0
+KEGG_mmu,mmu05161,Hepatitis B,1,5,4743,118,0.2,0.02487876871178579,ENSMUSG00000021277,0.11840384860617155,1.0
+KEGG_mmu,mmu04530,Tight junction,1,5,4743,120,0.2,0.02530044275774826,ENSMUSG00000052572,0.12030917798682668,1.0
+KEGG_mmu,mmu05167,Kaposi sarcoma-associated herpesvirus infection,1,5,4743,129,0.2,0.02719797596457938,ENSMUSG00000021277,0.12884243757733072,1.0
+KEGG_mmu,mmu05169,Epstein-Barr virus infection,1,5,4743,140,0.2,0.02951718321737297,ENSMUSG00000021277,0.13918191259727244,1.0
+KEGG_mmu,mmu05203,Viral carcinogenesis,1,5,4743,141,0.2,0.029728020240354206,ENSMUSG00000021277,0.14011697460811035,1.0
+KEGG_mmu,mmu04714,Thermogenesis,1,5,4743,204,0.2,0.043010752688172046,ENSMUSG00000029019,0.19740932254425,1.0
+KEGG_mmu,mmu05200,Pathways in cancer,1,5,4743,352,0.2,0.0742146320893949,ENSMUSG00000021277,0.32004822550692846,1.0
+KEGG_mmu,mmu00010,Glycolysis / Gluconeogenesis,0,5,4743,44,0.0,0.009276829011174362,,1.0,1.0
+KEGG_mmu,mmu00020,Citrate cycle (TCA cycle),0,5,4743,29,0.0,0.00611427366645583,,1.0,1.0
+KEGG_mmu,mmu00030,Pentose phosphate pathway,0,5,4743,23,0.0,0.004849251528568416,,1.0,1.0
+KEGG_mmu,mmu00040,Pentose and glucuronate interconversions,0,5,4743,14,0.0,0.0029517183217372973,,1.0,1.0
+KEGG_mmu,mmu00051,Fructose and mannose metabolism,0,5,4743,28,0.0,0.0059034366434745945,,1.0,1.0
+KEGG_mmu,mmu00052,Galactose metabolism,0,5,4743,21,0.0,0.004427577482605946,,1.0,1.0
+KEGG_mmu,mmu00053,Ascorbate and aldarate metabolism,0,5,4743,7,0.0,0.0014758591608686486,,1.0,1.0
+KEGG_mmu,mmu00061,Fatty acid biosynthesis,0,5,4743,11,0.0,0.0023192072527935905,,1.0,1.0
+KEGG_mmu,mmu00062,Fatty acid elongation,0,5,4743,23,0.0,0.004849251528568416,,1.0,1.0
+KEGG_mmu,mmu00071,Fatty acid degradation,0,5,4743,35,0.0,0.007379295804343242,,1.0,1.0
+KEGG_mmu,mmu00072,Synthesis and degradation of ketone bodies,0,5,4743,8,0.0,0.001686696183849884,,1.0,1.0
+KEGG_mmu,mmu00100,Steroid biosynthesis,0,5,4743,14,0.0,0.0029517183217372973,,1.0,1.0
+KEGG_mmu,mmu00120,Primary bile acid biosynthesis,0,5,4743,9,0.0,0.0018975332068311196,,1.0,1.0
+KEGG_mmu,mmu00130,Ubiquinone and other terpenoid-quinone biosynthesis,0,5,4743,9,0.0,0.0018975332068311196,,1.0,1.0
+KEGG_mmu,mmu00140,Steroid hormone biosynthesis,0,5,4743,12,0.0,0.002530044275774826,,1.0,1.0
+KEGG_mmu,mmu00190,Oxidative phosphorylation,0,5,4743,119,0.0,0.025089605734767026,,1.0,1.0
+KEGG_mmu,mmu00220,Arginine biosynthesis,0,5,4743,13,0.0,0.0027408812987560617,,1.0,1.0
+KEGG_mmu,mmu00230,Purine metabolism,0,5,4743,95,0.0,0.020029517183217372,,1.0,1.0
+KEGG_mmu,mmu00232,Caffeine metabolism,0,5,4743,1,0.0,0.0002108370229812355,,1.0,1.0
+KEGG_mmu,mmu00240,Pyrimidine metabolism,0,5,4743,43,0.0,0.009065991988193127,,1.0,1.0
+KEGG_mmu,mmu00250,"Alanine, aspartate and glutamate metabolism",0,5,4743,26,0.0,0.005481762597512123,,1.0,1.0
+KEGG_mmu,mmu00260,"Glycine, serine and threonine metabolism",0,5,4743,25,0.0,0.005270925574530887,,1.0,1.0
+KEGG_mmu,mmu00270,Cysteine and methionine metabolism,0,5,4743,31,0.0,0.006535947712418301,,1.0,1.0
+KEGG_mmu,mmu00280,"Valine, leucine and isoleucine degradation",0,5,4743,45,0.0,0.009487666034155597,,1.0,1.0
+KEGG_mmu,mmu00290,"Valine, leucine and isoleucine biosynthesis",0,5,4743,3,0.0,0.0006325110689437065,,1.0,1.0
+KEGG_mmu,mmu00310,Lysine degradation,0,5,4743,48,0.0,0.010120177103099304,,1.0,1.0
+KEGG_mmu,mmu00330,Arginine and proline metabolism,0,5,4743,36,0.0,0.007590132827324478,,1.0,1.0
+KEGG_mmu,mmu00340,Histidine metabolism,0,5,4743,14,0.0,0.0029517183217372973,,1.0,1.0
+KEGG_mmu,mmu00350,Tyrosine metabolism,0,5,4743,16,0.0,0.003373392367699768,,1.0,1.0
+KEGG_mmu,mmu00360,Phenylalanine metabolism,0,5,4743,7,0.0,0.0014758591608686486,,1.0,1.0
+KEGG_mmu,mmu00380,Tryptophan metabolism,0,5,4743,22,0.0,0.004638414505587181,,1.0,1.0
+KEGG_mmu,mmu00400,"Phenylalanine, tyrosine and tryptophan biosynthesis",0,5,4743,2,0.0,0.000421674045962471,,1.0,1.0
+KEGG_mmu,mmu00410,beta-Alanine metabolism,0,5,4743,22,0.0,0.004638414505587181,,1.0,1.0
+KEGG_mmu,mmu00430,Taurine and hypotaurine metabolism,0,5,4743,6,0.0,0.001265022137887413,,1.0,1.0
+KEGG_mmu,mmu00440,Phosphonate and phosphinate metabolism,0,5,4743,6,0.0,0.001265022137887413,,1.0,1.0
+KEGG_mmu,mmu00450,Selenocompound metabolism,0,5,4743,14,0.0,0.0029517183217372973,,1.0,1.0
+KEGG_mmu,mmu00471,D-Glutamine and D-glutamate metabolism,0,5,4743,4,0.0,0.000843348091924942,,1.0,1.0
+KEGG_mmu,mmu00480,Glutathione metabolism,0,5,4743,44,0.0,0.009276829011174362,,1.0,1.0
+KEGG_mmu,mmu00500,Starch and sucrose metabolism,0,5,4743,18,0.0,0.003795066413662239,,1.0,1.0
+KEGG_mmu,mmu00510,N-Glycan biosynthesis,0,5,4743,44,0.0,0.009276829011174362,,1.0,1.0
+KEGG_mmu,mmu00511,Other glycan degradation,0,5,4743,14,0.0,0.0029517183217372973,,1.0,1.0
+KEGG_mmu,mmu00512,Mucin type O-glycan biosynthesis,0,5,4743,17,0.0,0.0035842293906810036,,1.0,1.0
+KEGG_mmu,mmu00514,Other types of O-glycan biosynthesis,0,5,4743,20,0.0,0.00421674045962471,,1.0,1.0
+KEGG_mmu,mmu00515,Mannose type O-glycan biosynthesis,0,5,4743,20,0.0,0.00421674045962471,,1.0,1.0
+KEGG_mmu,mmu00520,Amino sugar and nucleotide sugar metabolism,0,5,4743,37,0.0,0.0078009698503057135,,1.0,1.0
+KEGG_mmu,mmu00524,"Neomycin, kanamycin and gentamicin biosynthesis",0,5,4743,1,0.0,0.0002108370229812355,,1.0,1.0
+KEGG_mmu,mmu00531,Glycosaminoglycan degradation,0,5,4743,14,0.0,0.0029517183217372973,,1.0,1.0
+KEGG_mmu,mmu00532,Glycosaminoglycan biosynthesis - chondroitin sulfate / dermatan sulfate,0,5,4743,16,0.0,0.003373392367699768,,1.0,1.0
+KEGG_mmu,mmu00533,Glycosaminoglycan biosynthesis - keratan sulfate,0,5,4743,12,0.0,0.002530044275774826,,1.0,1.0
+KEGG_mmu,mmu00561,Glycerolipid metabolism,0,5,4743,45,0.0,0.009487666034155597,,1.0,1.0
+KEGG_mmu,mmu00562,Inositol phosphate metabolism,0,5,4743,60,0.0,0.01265022137887413,,1.0,1.0
+KEGG_mmu,mmu00563,Glycosylphosphatidylinositol (GPI)-anchor biosynthesis,0,5,4743,23,0.0,0.004849251528568416,,1.0,1.0
+KEGG_mmu,mmu00564,Glycerophospholipid metabolism,0,5,4743,71,0.0,0.014969428631667722,,1.0,1.0
+KEGG_mmu,mmu00565,Ether lipid metabolism,0,5,4743,28,0.0,0.0059034366434745945,,1.0,1.0
+KEGG_mmu,mmu00590,Arachidonic acid metabolism,0,5,4743,27,0.0,0.0056925996204933585,,1.0,1.0
+KEGG_mmu,mmu00591,Linoleic acid metabolism,0,5,4743,7,0.0,0.0014758591608686486,,1.0,1.0
+KEGG_mmu,mmu00592,alpha-Linolenic acid metabolism,0,5,4743,8,0.0,0.001686696183849884,,1.0,1.0
+KEGG_mmu,mmu00600,Sphingolipid metabolism,0,5,4743,38,0.0,0.00801180687328695,,1.0,1.0
+KEGG_mmu,mmu00601,Glycosphingolipid biosynthesis - lacto and neolacto series,0,5,4743,16,0.0,0.003373392367699768,,1.0,1.0
+KEGG_mmu,mmu00603,Glycosphingolipid biosynthesis - globo and isoglobo series,0,5,4743,11,0.0,0.0023192072527935905,,1.0,1.0
+KEGG_mmu,mmu00604,Glycosphingolipid biosynthesis - ganglio series,0,5,4743,15,0.0,0.0031625553447185324,,1.0,1.0
+KEGG_mmu,mmu00620,Pyruvate metabolism,0,5,4743,31,0.0,0.006535947712418301,,1.0,1.0
+KEGG_mmu,mmu00630,Glyoxylate and dicarboxylate metabolism,0,5,4743,22,0.0,0.004638414505587181,,1.0,1.0
+KEGG_mmu,mmu00640,Propanoate metabolism,0,5,4743,27,0.0,0.0056925996204933585,,1.0,1.0
+KEGG_mmu,mmu00650,Butanoate metabolism,0,5,4743,17,0.0,0.0035842293906810036,,1.0,1.0
+KEGG_mmu,mmu00670,One carbon pool by folate,0,5,4743,14,0.0,0.0029517183217372973,,1.0,1.0
+KEGG_mmu,mmu00730,Thiamine metabolism,0,5,4743,11,0.0,0.0023192072527935905,,1.0,1.0
+KEGG_mmu,mmu00740,Riboflavin metabolism,0,5,4743,6,0.0,0.001265022137887413,,1.0,1.0
+KEGG_mmu,mmu00750,Vitamin B6 metabolism,0,5,4743,6,0.0,0.001265022137887413,,1.0,1.0
+KEGG_mmu,mmu00760,Nicotinate and nicotinamide metabolism,0,5,4743,19,0.0,0.004005903436643475,,1.0,1.0
+KEGG_mmu,mmu00770,Pantothenate and CoA biosynthesis,0,5,4743,13,0.0,0.0027408812987560617,,1.0,1.0
+KEGG_mmu,mmu00780,Biotin metabolism,0,5,4743,3,0.0,0.0006325110689437065,,1.0,1.0
+KEGG_mmu,mmu00785,Lipoic acid metabolism,0,5,4743,3,0.0,0.0006325110689437065,,1.0,1.0
+KEGG_mmu,mmu00790,Folate biosynthesis,0,5,4743,18,0.0,0.003795066413662239,,1.0,1.0
+KEGG_mmu,mmu00830,Retinol metabolism,0,5,4743,15,0.0,0.0031625553447185324,,1.0,1.0
+KEGG_mmu,mmu00860,Porphyrin and chlorophyll metabolism,0,5,4743,22,0.0,0.004638414505587181,,1.0,1.0
+KEGG_mmu,mmu00900,Terpenoid backbone biosynthesis,0,5,4743,21,0.0,0.004427577482605946,,1.0,1.0
+KEGG_mmu,mmu00910,Nitrogen metabolism,0,5,4743,11,0.0,0.0023192072527935905,,1.0,1.0
+KEGG_mmu,mmu00920,Sulfur metabolism,0,5,4743,8,0.0,0.001686696183849884,,1.0,1.0
+KEGG_mmu,mmu00970,Aminoacyl-tRNA biosynthesis,0,5,4743,43,0.0,0.009065991988193127,,1.0,1.0
+KEGG_mmu,mmu00980,Metabolism of xenobiotics by cytochrome P450,0,5,4743,26,0.0,0.005481762597512123,,1.0,1.0
+KEGG_mmu,mmu00982,Drug metabolism - cytochrome P450,0,5,4743,25,0.0,0.005270925574530887,,1.0,1.0
+KEGG_mmu,mmu00983,Drug metabolism - other enzymes,0,5,4743,41,0.0,0.008644317942230655,,1.0,1.0
+KEGG_mmu,mmu01040,Biosynthesis of unsaturated fatty acids,0,5,4743,22,0.0,0.004638414505587181,,1.0,1.0
+KEGG_mmu,mmu01521,EGFR tyrosine kinase inhibitor resistance,0,5,4743,64,0.0,0.013493569470799072,,1.0,1.0
+KEGG_mmu,mmu01522,Endocrine resistance,0,5,4743,77,0.0,0.016234450769555132,,1.0,1.0
+KEGG_mmu,mmu01523,Antifolate resistance,0,5,4743,18,0.0,0.003795066413662239,,1.0,1.0
+KEGG_mmu,mmu01524,Platinum drug resistance,0,5,4743,55,0.0,0.011596036263967952,,1.0,1.0
+KEGG_mmu,mmu02010,ABC transporters,0,5,4743,30,0.0,0.006325110689437065,,1.0,1.0
+KEGG_mmu,mmu03008,Ribosome biogenesis in eukaryotes,0,5,4743,70,0.0,0.014758591608686485,,1.0,1.0
+KEGG_mmu,mmu03010,Ribosome,0,5,4743,127,0.0,0.02677630191861691,,1.0,1.0
+KEGG_mmu,mmu03013,RNA transport,0,5,4743,144,0.0,0.030360531309297913,,1.0,1.0
+KEGG_mmu,mmu03015,mRNA surveillance pathway,0,5,4743,79,0.0,0.016656124815517606,,1.0,1.0
+KEGG_mmu,mmu03018,RNA degradation,0,5,4743,70,0.0,0.014758591608686485,,1.0,1.0
+KEGG_mmu,mmu03020,RNA polymerase,0,5,4743,28,0.0,0.0059034366434745945,,1.0,1.0
+KEGG_mmu,mmu03022,Basal transcription factors,0,5,4743,39,0.0,0.008222643896268185,,1.0,1.0
+KEGG_mmu,mmu03030,DNA replication,0,5,4743,28,0.0,0.0059034366434745945,,1.0,1.0
+KEGG_mmu,mmu03040,Spliceosome,0,5,4743,128,0.0,0.026987138941598144,,1.0,1.0
+KEGG_mmu,mmu03050,Proteasome,0,5,4743,42,0.0,0.008855154965211892,,1.0,1.0
+KEGG_mmu,mmu03060,Protein export,0,5,4743,27,0.0,0.0056925996204933585,,1.0,1.0
+KEGG_mmu,mmu03320,PPAR signaling pathway,0,5,4743,42,0.0,0.008855154965211892,,1.0,1.0
+KEGG_mmu,mmu03410,Base excision repair,0,5,4743,26,0.0,0.005481762597512123,,1.0,1.0
+KEGG_mmu,mmu03420,Nucleotide excision repair,0,5,4743,39,0.0,0.008222643896268185,,1.0,1.0
+KEGG_mmu,mmu03430,Mismatch repair,0,5,4743,20,0.0,0.00421674045962471,,1.0,1.0
+KEGG_mmu,mmu03440,Homologous recombination,0,5,4743,26,0.0,0.005481762597512123,,1.0,1.0
+KEGG_mmu,mmu03450,Non-homologous end-joining,0,5,4743,12,0.0,0.002530044275774826,,1.0,1.0
+KEGG_mmu,mmu03460,Fanconi anemia pathway,0,5,4743,34,0.0,0.007168458781362007,,1.0,1.0
+KEGG_mmu,mmu04010,MAPK signaling pathway,0,5,4743,210,0.0,0.044275774826059454,,1.0,1.0
+KEGG_mmu,mmu04012,ErbB signaling pathway,0,5,4743,73,0.0,0.015391102677630192,,1.0,1.0
+KEGG_mmu,mmu04014,Ras signaling pathway,0,5,4743,154,0.0,0.032468901539110265,,1.0,1.0
+KEGG_mmu,mmu04015,Rap1 signaling pathway,0,5,4743,140,0.0,0.02951718321737297,,1.0,1.0
+KEGG_mmu,mmu04020,Calcium signaling pathway,0,5,4743,119,0.0,0.025089605734767026,,1.0,1.0
+KEGG_mmu,mmu04024,cAMP signaling pathway,0,5,4743,132,0.0,0.027830487033523088,,1.0,1.0
+KEGG_mmu,mmu04060,Cytokine-cytokine receptor interaction,0,5,4743,76,0.0,0.0160236137465739,,1.0,1.0
+KEGG_mmu,mmu04062,Chemokine signaling pathway,0,5,4743,115,0.0,0.024246257642842082,,1.0,1.0
+KEGG_mmu,mmu04066,HIF-1 signaling pathway,0,5,4743,76,0.0,0.0160236137465739,,1.0,1.0
+KEGG_mmu,mmu04068,FoxO signaling pathway,0,5,4743,97,0.0,0.020451191229179842,,1.0,1.0
+KEGG_mmu,mmu04070,Phosphatidylinositol signaling system,0,5,4743,81,0.0,0.017077798861480076,,1.0,1.0
+KEGG_mmu,mmu04071,Sphingolipid signaling pathway,0,5,4743,99,0.0,0.020872865275142316,,1.0,1.0
+KEGG_mmu,mmu04072,Phospholipase D signaling pathway,0,5,4743,109,0.0,0.02298123550495467,,1.0,1.0
+KEGG_mmu,mmu04080,Neuroactive ligand-receptor interaction,0,5,4743,112,0.0,0.023613746573898378,,1.0,1.0
+KEGG_mmu,mmu04110,Cell cycle,0,5,4743,92,0.0,0.019397006114273665,,1.0,1.0
+KEGG_mmu,mmu04114,Oocyte meiosis,0,5,4743,81,0.0,0.017077798861480076,,1.0,1.0
+KEGG_mmu,mmu04115,p53 signaling pathway,0,5,4743,51,0.0,0.010752688172043012,,1.0,1.0
+KEGG_mmu,mmu04120,Ubiquitin mediated proteolysis,0,5,4743,122,0.0,0.025722116803710733,,1.0,1.0
+KEGG_mmu,mmu04122,Sulfur relay system,0,5,4743,8,0.0,0.001686696183849884,,1.0,1.0
+KEGG_mmu,mmu04130,SNARE interactions in vesicular transport,0,5,4743,31,0.0,0.006535947712418301,,1.0,1.0
+KEGG_mmu,mmu04136,Autophagy - other,0,5,4743,30,0.0,0.006325110689437065,,1.0,1.0
+KEGG_mmu,mmu04137,Mitophagy - animal,0,5,4743,59,0.0,0.012439384355892895,,1.0,1.0
+KEGG_mmu,mmu04140,Autophagy - animal,0,5,4743,120,0.0,0.02530044275774826,,1.0,1.0
+KEGG_mmu,mmu04141,Protein processing in endoplasmic reticulum,0,5,4743,150,0.0,0.031625553447185324,,1.0,1.0
+KEGG_mmu,mmu04142,Lysosome,0,5,4743,107,0.0,0.0225595614589922,,1.0,1.0
+KEGG_mmu,mmu04144,Endocytosis,0,5,4743,210,0.0,0.044275774826059454,,1.0,1.0
+KEGG_mmu,mmu04145,Phagosome,0,5,4743,95,0.0,0.020029517183217372,,1.0,1.0
+KEGG_mmu,mmu04146,Peroxisome,0,5,4743,71,0.0,0.014969428631667722,,1.0,1.0
+KEGG_mmu,mmu04150,mTOR signaling pathway,0,5,4743,121,0.0,0.025511279780729496,,1.0,1.0
+KEGG_mmu,mmu04151,PI3K-Akt signaling pathway,0,5,4743,217,0.0,0.0457516339869281,,1.0,1.0
+KEGG_mmu,mmu04152,AMPK signaling pathway,0,5,4743,95,0.0,0.020029517183217372,,1.0,1.0
+KEGG_mmu,mmu04210,Apoptosis,0,5,4743,99,0.0,0.020872865275142316,,1.0,1.0
+KEGG_mmu,mmu04211,Longevity regulating pathway,0,5,4743,76,0.0,0.0160236137465739,,1.0,1.0
+KEGG_mmu,mmu04213,Longevity regulating pathway - multiple species,0,5,4743,54,0.0,0.011385199240986717,,1.0,1.0
+KEGG_mmu,mmu04215,Apoptosis - multiple species,0,5,4743,22,0.0,0.004638414505587181,,1.0,1.0
+KEGG_mmu,mmu04216,Ferroptosis,0,5,4743,34,0.0,0.007168458781362007,,1.0,1.0
+KEGG_mmu,mmu04217,Necroptosis,0,5,4743,95,0.0,0.020029517183217372,,1.0,1.0
+KEGG_mmu,mmu04218,Cellular senescence,0,5,4743,119,0.0,0.025089605734767026,,1.0,1.0
+KEGG_mmu,mmu04260,Cardiac muscle contraction,0,5,4743,55,0.0,0.011596036263967952,,1.0,1.0
+KEGG_mmu,mmu04261,Adrenergic signaling in cardiomyocytes,0,5,4743,103,0.0,0.021716213367067257,,1.0,1.0
+KEGG_mmu,mmu04310,Wnt signaling pathway,0,5,4743,103,0.0,0.021716213367067257,,1.0,1.0
+KEGG_mmu,mmu04330,Notch signaling pathway,0,5,4743,40,0.0,0.00843348091924942,,1.0,1.0
+KEGG_mmu,mmu04340,Hedgehog signaling pathway,0,5,4743,34,0.0,0.007168458781362007,,1.0,1.0
+KEGG_mmu,mmu04350,TGF-beta signaling pathway,0,5,4743,58,0.0,0.01222854733291166,,1.0,1.0
+KEGG_mmu,mmu04360,Axon guidance,0,5,4743,143,0.0,0.030149694286316676,,1.0,1.0
+KEGG_mmu,mmu04370,VEGF signaling pathway,0,5,4743,43,0.0,0.009065991988193127,,1.0,1.0
+KEGG_mmu,mmu04371,Apelin signaling pathway,0,5,4743,100,0.0,0.02108370229812355,,1.0,1.0
+KEGG_mmu,mmu04380,Osteoclast differentiation,0,5,4743,77,0.0,0.016234450769555132,,1.0,1.0
+KEGG_mmu,mmu04392,Hippo signaling pathway - multiple species,0,5,4743,19,0.0,0.004005903436643475,,1.0,1.0
+KEGG_mmu,mmu04510,Focal adhesion,0,5,4743,144,0.0,0.030360531309297913,,1.0,1.0
+KEGG_mmu,mmu04512,ECM-receptor interaction,0,5,4743,49,0.0,0.01033101412608054,,1.0,1.0
+KEGG_mmu,mmu04514,Cell adhesion molecules (CAMs),0,5,4743,75,0.0,0.015812776723592662,,1.0,1.0
+KEGG_mmu,mmu04520,Adherens junction,0,5,4743,59,0.0,0.012439384355892895,,1.0,1.0
+KEGG_mmu,mmu04540,Gap junction,0,5,4743,60,0.0,0.01265022137887413,,1.0,1.0
+KEGG_mmu,mmu04550,Signaling pathways regulating pluripotency of stem cells,0,5,4743,85,0.0,0.017921146953405017,,1.0,1.0
+KEGG_mmu,mmu04610,Complement and coagulation cascades,0,5,4743,33,0.0,0.006957621758380772,,1.0,1.0
+KEGG_mmu,mmu04611,Platelet activation,0,5,4743,79,0.0,0.016656124815517606,,1.0,1.0
+KEGG_mmu,mmu04612,Antigen processing and presentation,0,5,4743,45,0.0,0.009487666034155597,,1.0,1.0
+KEGG_mmu,mmu04614,Renin-angiotensin system,0,5,4743,17,0.0,0.0035842293906810036,,1.0,1.0
+KEGG_mmu,mmu04623,Cytosolic DNA-sensing pathway,0,5,4743,35,0.0,0.007379295804343242,,1.0,1.0
+KEGG_mmu,mmu04625,C-type lectin receptor signaling pathway,0,5,4743,67,0.0,0.01412608053974278,,1.0,1.0
+KEGG_mmu,mmu04630,Jak-STAT signaling pathway,0,5,4743,79,0.0,0.016656124815517606,,1.0,1.0
+KEGG_mmu,mmu04640,Hematopoietic cell lineage,0,5,4743,32,0.0,0.006746784735399536,,1.0,1.0
+KEGG_mmu,mmu04650,Natural killer cell mediated cytotoxicity,0,5,4743,54,0.0,0.011385199240986717,,1.0,1.0
+KEGG_mmu,mmu04658,Th1 and Th2 cell differentiation,0,5,4743,52,0.0,0.010963525195024247,,1.0,1.0
+KEGG_mmu,mmu04659,Th17 cell differentiation,0,5,4743,62,0.0,0.013071895424836602,,1.0,1.0
+KEGG_mmu,mmu04660,T cell receptor signaling pathway,0,5,4743,66,0.0,0.013915243516761544,,1.0,1.0
+KEGG_mmu,mmu04662,B cell receptor signaling pathway,0,5,4743,50,0.0,0.010541851149061775,,1.0,1.0
+KEGG_mmu,mmu04664,Fc epsilon RI signaling pathway,0,5,4743,44,0.0,0.009276829011174362,,1.0,1.0
+KEGG_mmu,mmu04666,Fc gamma R-mediated phagocytosis,0,5,4743,69,0.0,0.01454775458570525,,1.0,1.0
+KEGG_mmu,mmu04670,Leukocyte transendothelial migration,0,5,4743,70,0.0,0.014758591608686485,,1.0,1.0
+KEGG_mmu,mmu04672,Intestinal immune network for IgA production,0,5,4743,12,0.0,0.002530044275774826,,1.0,1.0
+KEGG_mmu,mmu04710,Circadian rhythm,0,5,4743,25,0.0,0.005270925574530887,,1.0,1.0
+KEGG_mmu,mmu04713,Circadian entrainment,0,5,4743,66,0.0,0.013915243516761544,,1.0,1.0
+KEGG_mmu,mmu04720,Long-term potentiation,0,5,4743,52,0.0,0.010963525195024247,,1.0,1.0
+KEGG_mmu,mmu04721,Synaptic vesicle cycle,0,5,4743,56,0.0,0.011806873286949189,,1.0,1.0
+KEGG_mmu,mmu04722,Neurotrophin signaling pathway,0,5,4743,106,0.0,0.022348724436010964,,1.0,1.0
+KEGG_mmu,mmu04723,Retrograde endocannabinoid signaling,0,5,4743,112,0.0,0.023613746573898378,,1.0,1.0
+KEGG_mmu,mmu04724,Glutamatergic synapse,0,5,4743,77,0.0,0.016234450769555132,,1.0,1.0
+KEGG_mmu,mmu04725,Cholinergic synapse,0,5,4743,84,0.0,0.017710309930423784,,1.0,1.0
+KEGG_mmu,mmu04726,Serotonergic synapse,0,5,4743,67,0.0,0.01412608053974278,,1.0,1.0
+KEGG_mmu,mmu04727,GABAergic synapse,0,5,4743,59,0.0,0.012439384355892895,,1.0,1.0
+KEGG_mmu,mmu04728,Dopaminergic synapse,0,5,4743,98,0.0,0.02066202825216108,,1.0,1.0
+KEGG_mmu,mmu04730,Long-term depression,0,5,4743,38,0.0,0.00801180687328695,,1.0,1.0
+KEGG_mmu,mmu04740,Olfactory transduction,0,5,4743,30,0.0,0.006325110689437065,,1.0,1.0
+KEGG_mmu,mmu04742,Taste transduction,0,5,4743,31,0.0,0.006535947712418301,,1.0,1.0
+KEGG_mmu,mmu04744,Phototransduction,0,5,4743,5,0.0,0.0010541851149061775,,1.0,1.0
+KEGG_mmu,mmu04750,Inflammatory mediator regulation of TRP channels,0,5,4743,68,0.0,0.014336917562724014,,1.0,1.0
+KEGG_mmu,mmu04810,Regulation of actin cytoskeleton,0,5,4743,149,0.0,0.03141471642420409,,1.0,1.0
+KEGG_mmu,mmu04910,Insulin signaling pathway,0,5,4743,113,0.0,0.02382458359687961,,1.0,1.0
+KEGG_mmu,mmu04911,Insulin secretion,0,5,4743,60,0.0,0.01265022137887413,,1.0,1.0
+KEGG_mmu,mmu04912,GnRH signaling pathway,0,5,4743,66,0.0,0.013915243516761544,,1.0,1.0
+KEGG_mmu,mmu04913,Ovarian steroidogenesis,0,5,4743,25,0.0,0.005270925574530887,,1.0,1.0
+KEGG_mmu,mmu04914,Progesterone-mediated oocyte maturation,0,5,4743,68,0.0,0.014336917562724014,,1.0,1.0
+KEGG_mmu,mmu04915,Estrogen signaling pathway,0,5,4743,84,0.0,0.017710309930423784,,1.0,1.0
+KEGG_mmu,mmu04916,Melanogenesis,0,5,4743,64,0.0,0.013493569470799072,,1.0,1.0
+KEGG_mmu,mmu04917,Prolactin signaling pathway,0,5,4743,53,0.0,0.011174362218005482,,1.0,1.0
+KEGG_mmu,mmu04918,Thyroid hormone synthesis,0,5,4743,45,0.0,0.009487666034155597,,1.0,1.0
+KEGG_mmu,mmu04919,Thyroid hormone signaling pathway,0,5,4743,97,0.0,0.020451191229179842,,1.0,1.0
+KEGG_mmu,mmu04920,Adipocytokine signaling pathway,0,5,4743,52,0.0,0.010963525195024247,,1.0,1.0
+KEGG_mmu,mmu04921,Oxytocin signaling pathway,0,5,4743,98,0.0,0.02066202825216108,,1.0,1.0
+KEGG_mmu,mmu04922,Glucagon signaling pathway,0,5,4743,71,0.0,0.014969428631667722,,1.0,1.0
+KEGG_mmu,mmu04923,Regulation of lipolysis in adipocytes,0,5,4743,37,0.0,0.0078009698503057135,,1.0,1.0
+KEGG_mmu,mmu04924,Renin secretion,0,5,4743,40,0.0,0.00843348091924942,,1.0,1.0
+KEGG_mmu,mmu04925,Aldosterone synthesis and secretion,0,5,4743,69,0.0,0.01454775458570525,,1.0,1.0
+KEGG_mmu,mmu04926,Relaxin signaling pathway,0,5,4743,95,0.0,0.020029517183217372,,1.0,1.0
+KEGG_mmu,mmu04927,Cortisol synthesis and secretion,0,5,4743,43,0.0,0.009065991988193127,,1.0,1.0
+KEGG_mmu,mmu04928,"Parathyroid hormone synthesis, secretion and action",0,5,4743,72,0.0,0.015180265654648957,,1.0,1.0
+KEGG_mmu,mmu04930,Type II diabetes mellitus,0,5,4743,30,0.0,0.006325110689437065,,1.0,1.0
+KEGG_mmu,mmu04931,Insulin resistance,0,5,4743,82,0.0,0.01728863588446131,,1.0,1.0
+KEGG_mmu,mmu04932,Non-alcoholic fatty liver disease (NAFLD),0,5,4743,122,0.0,0.025722116803710733,,1.0,1.0
+KEGG_mmu,mmu04933,AGE-RAGE signaling pathway in diabetic complications,0,5,4743,77,0.0,0.016234450769555132,,1.0,1.0
+KEGG_mmu,mmu04934,Cushing syndrome,0,5,4743,105,0.0,0.022137887413029727,,1.0,1.0
+KEGG_mmu,mmu04940,Type I diabetes mellitus,0,5,4743,17,0.0,0.0035842293906810036,,1.0,1.0
+KEGG_mmu,mmu04950,Maturity onset diabetes of the young,0,5,4743,3,0.0,0.0006325110689437065,,1.0,1.0
+KEGG_mmu,mmu04960,Aldosterone-regulated sodium reabsorption,0,5,4743,25,0.0,0.005270925574530887,,1.0,1.0
+KEGG_mmu,mmu04961,Endocrine and other factor-regulated calcium reabsorption,0,5,4743,34,0.0,0.007168458781362007,,1.0,1.0
+KEGG_mmu,mmu04962,Vasopressin-regulated water reabsorption,0,5,4743,35,0.0,0.007379295804343242,,1.0,1.0
+KEGG_mmu,mmu04964,Proximal tubule bicarbonate reclamation,0,5,4743,17,0.0,0.0035842293906810036,,1.0,1.0
+KEGG_mmu,mmu04966,Collecting duct acid secretion,0,5,4743,17,0.0,0.0035842293906810036,,1.0,1.0
+KEGG_mmu,mmu04970,Salivary secretion,0,5,4743,46,0.0,0.009698503057136832,,1.0,1.0
+KEGG_mmu,mmu04971,Gastric acid secretion,0,5,4743,46,0.0,0.009698503057136832,,1.0,1.0
+KEGG_mmu,mmu04972,Pancreatic secretion,0,5,4743,52,0.0,0.010963525195024247,,1.0,1.0
+KEGG_mmu,mmu04973,Carbohydrate digestion and absorption,0,5,4743,21,0.0,0.004427577482605946,,1.0,1.0
+KEGG_mmu,mmu04974,Protein digestion and absorption,0,5,4743,42,0.0,0.008855154965211892,,1.0,1.0
+KEGG_mmu,mmu04975,Fat digestion and absorption,0,5,4743,16,0.0,0.003373392367699768,,1.0,1.0
+KEGG_mmu,mmu04976,Bile secretion,0,5,4743,37,0.0,0.0078009698503057135,,1.0,1.0
+KEGG_mmu,mmu04977,Vitamin digestion and absorption,0,5,4743,14,0.0,0.0029517183217372973,,1.0,1.0
+KEGG_mmu,mmu04978,Mineral absorption,0,5,4743,27,0.0,0.0056925996204933585,,1.0,1.0
+KEGG_mmu,mmu04979,Cholesterol metabolism,0,5,4743,29,0.0,0.00611427366645583,,1.0,1.0
+KEGG_mmu,mmu05010,Alzheimer disease,0,5,4743,144,0.0,0.030360531309297913,,1.0,1.0
+KEGG_mmu,mmu05012,Parkinson disease,0,5,4743,128,0.0,0.026987138941598144,,1.0,1.0
+KEGG_mmu,mmu05014,Amyotrophic lateral sclerosis (ALS),0,5,4743,42,0.0,0.008855154965211892,,1.0,1.0
+KEGG_mmu,mmu05016,Huntington disease,0,5,4743,152,0.0,0.0320472274931478,,1.0,1.0
+KEGG_mmu,mmu05020,Prion diseases,0,5,4743,24,0.0,0.005060088551549652,,1.0,1.0
+KEGG_mmu,mmu05030,Cocaine addiction,0,5,4743,30,0.0,0.006325110689437065,,1.0,1.0
+KEGG_mmu,mmu05031,Amphetamine addiction,0,5,4743,47,0.0,0.00990934008011807,,1.0,1.0
+KEGG_mmu,mmu05032,Morphine addiction,0,5,4743,64,0.0,0.013493569470799072,,1.0,1.0
+KEGG_mmu,mmu05033,Nicotine addiction,0,5,4743,22,0.0,0.004638414505587181,,1.0,1.0
+KEGG_mmu,mmu05034,Alcoholism,0,5,4743,97,0.0,0.020451191229179842,,1.0,1.0
+KEGG_mmu,mmu05100,Bacterial invasion of epithelial cells,0,5,4743,64,0.0,0.013493569470799072,,1.0,1.0
+KEGG_mmu,mmu05132,Salmonella infection,0,5,4743,53,0.0,0.011174362218005482,,1.0,1.0
+KEGG_mmu,mmu05133,Pertussis,0,5,4743,42,0.0,0.008855154965211892,,1.0,1.0
+KEGG_mmu,mmu05134,Legionellosis,0,5,4743,30,0.0,0.006325110689437065,,1.0,1.0
+KEGG_mmu,mmu05140,Leishmaniasis,0,5,4743,37,0.0,0.0078009698503057135,,1.0,1.0
+KEGG_mmu,mmu05142,Chagas disease (American trypanosomiasis),0,5,4743,67,0.0,0.01412608053974278,,1.0,1.0
+KEGG_mmu,mmu05143,African trypanosomiasis,0,5,4743,14,0.0,0.0029517183217372973,,1.0,1.0
+KEGG_mmu,mmu05144,Malaria,0,5,4743,21,0.0,0.004427577482605946,,1.0,1.0
+KEGG_mmu,mmu05145,Toxoplasmosis,0,5,4743,75,0.0,0.015812776723592662,,1.0,1.0
+KEGG_mmu,mmu05146,Amoebiasis,0,5,4743,53,0.0,0.011174362218005482,,1.0,1.0
+KEGG_mmu,mmu05150,Staphylococcus aureus infection,0,5,4743,18,0.0,0.003795066413662239,,1.0,1.0
+KEGG_mmu,mmu05152,Tuberculosis,0,5,4743,103,0.0,0.021716213367067257,,1.0,1.0
+KEGG_mmu,mmu05163,Human cytomegalovirus infection,0,5,4743,164,0.0,0.03457727176892262,,1.0,1.0
+KEGG_mmu,mmu05164,Influenza A,0,5,4743,106,0.0,0.022348724436010964,,1.0,1.0
+KEGG_mmu,mmu05166,Human T-cell leukemia virus 1 infection,0,5,4743,158,0.0,0.03331224963103521,,1.0,1.0
+KEGG_mmu,mmu05170,Human immunodeficiency virus 1 infection,0,5,4743,147,0.0,0.03099304237824162,,1.0,1.0
+KEGG_mmu,mmu05202,Transcriptional misregulation in cancer,0,5,4743,114,0.0,0.02403542061986085,,1.0,1.0
+KEGG_mmu,mmu05204,Chemical carcinogenesis,0,5,4743,27,0.0,0.0056925996204933585,,1.0,1.0
+KEGG_mmu,mmu05205,Proteoglycans in cancer,0,5,4743,152,0.0,0.0320472274931478,,1.0,1.0
+KEGG_mmu,mmu05206,MicroRNAs in cancer,0,5,4743,107,0.0,0.0225595614589922,,1.0,1.0
+KEGG_mmu,mmu05210,Colorectal cancer,0,5,4743,73,0.0,0.015391102677630192,,1.0,1.0
+KEGG_mmu,mmu05211,Renal cell carcinoma,0,5,4743,63,0.0,0.013282732447817837,,1.0,1.0
+KEGG_mmu,mmu05212,Pancreatic cancer,0,5,4743,67,0.0,0.01412608053974278,,1.0,1.0
+KEGG_mmu,mmu05213,Endometrial cancer,0,5,4743,52,0.0,0.010963525195024247,,1.0,1.0
+KEGG_mmu,mmu05214,Glioma,0,5,4743,66,0.0,0.013915243516761544,,1.0,1.0
+KEGG_mmu,mmu05215,Prostate cancer,0,5,4743,76,0.0,0.0160236137465739,,1.0,1.0
+KEGG_mmu,mmu05216,Thyroid cancer,0,5,4743,32,0.0,0.006746784735399536,,1.0,1.0
+KEGG_mmu,mmu05217,Basal cell carcinoma,0,5,4743,35,0.0,0.007379295804343242,,1.0,1.0
+KEGG_mmu,mmu05218,Melanoma,0,5,4743,50,0.0,0.010541851149061775,,1.0,1.0
+KEGG_mmu,mmu05219,Bladder cancer,0,5,4743,34,0.0,0.007168458781362007,,1.0,1.0
+KEGG_mmu,mmu05220,Chronic myeloid leukemia,0,5,4743,72,0.0,0.015180265654648957,,1.0,1.0
+KEGG_mmu,mmu05221,Acute myeloid leukemia,0,5,4743,53,0.0,0.011174362218005482,,1.0,1.0
+KEGG_mmu,mmu05223,Non-small cell lung cancer,0,5,4743,60,0.0,0.01265022137887413,,1.0,1.0
+KEGG_mmu,mmu05224,Breast cancer,0,5,4743,94,0.0,0.01981868016023614,,1.0,1.0
+KEGG_mmu,mmu05225,Hepatocellular carcinoma,0,5,4743,130,0.0,0.027408812987560614,,1.0,1.0
+KEGG_mmu,mmu05226,Gastric cancer,0,5,4743,97,0.0,0.020451191229179842,,1.0,1.0
+KEGG_mmu,mmu05230,Central carbon metabolism in cancer,0,5,4743,51,0.0,0.010752688172043012,,1.0,1.0
+KEGG_mmu,mmu05231,Choline metabolism in cancer,0,5,4743,77,0.0,0.016234450769555132,,1.0,1.0
+KEGG_mmu,mmu05310,Asthma,0,5,4743,8,0.0,0.001686696183849884,,1.0,1.0
+KEGG_mmu,mmu05320,Autoimmune thyroid disease,0,5,4743,13,0.0,0.0027408812987560617,,1.0,1.0
+KEGG_mmu,mmu05321,Inflammatory bowel disease (IBD),0,5,4743,22,0.0,0.004638414505587181,,1.0,1.0
+KEGG_mmu,mmu05322,Systemic lupus erythematosus,0,5,4743,41,0.0,0.008644317942230655,,1.0,1.0
+KEGG_mmu,mmu05323,Rheumatoid arthritis,0,5,4743,37,0.0,0.0078009698503057135,,1.0,1.0
+KEGG_mmu,mmu05330,Allograft rejection,0,5,4743,13,0.0,0.0027408812987560617,,1.0,1.0
+KEGG_mmu,mmu05332,Graft-versus-host disease,0,5,4743,12,0.0,0.002530044275774826,,1.0,1.0
+KEGG_mmu,mmu05340,Primary immunodeficiency,0,5,4743,11,0.0,0.0023192072527935905,,1.0,1.0
+KEGG_mmu,mmu05410,Hypertrophic cardiomyopathy (HCM),0,5,4743,47,0.0,0.00990934008011807,,1.0,1.0
+KEGG_mmu,mmu05412,Arrhythmogenic right ventricular cardiomyopathy (ARVC),0,5,4743,41,0.0,0.008644317942230655,,1.0,1.0
+KEGG_mmu,mmu05414,Dilated cardiomyopathy (DCM),0,5,4743,51,0.0,0.010752688172043012,,1.0,1.0
+KEGG_mmu,mmu05416,Viral myocarditis,0,5,4743,34,0.0,0.007168458781362007,,1.0,1.0
+KEGG_mmu,mmu05418,Fluid shear stress and atherosclerosis,0,5,4743,106,0.0,0.022348724436010964,,1.0,1.0
